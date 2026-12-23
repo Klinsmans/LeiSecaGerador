@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Lei Seca no Bolso — Estudo Mobile para Concursos</title>
+  <meta name="description" content="Web App PWA mobile-first para leitura ativa de lei seca com uma mão, modo lacuna, tradução de artigos e pegadinhas de banca.">
+  <meta name="theme-color" content="#164e93" id="meta-theme-color">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Lei Seca">
+
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/svg+xml" href="icons/icon.svg">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+
+  <!-- Tipografia editorial legível (com fallback nativo imediato para uso offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <!-- ====================================================================
+         TELA 1: INICIAL (Progresso Geral, Tiro Rápido, Matérias e Backup)
+         ==================================================================== -->
+    <main id="view-home" class="view">
+      <header class="home-header">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">§</div>
+          <div class="brand-text">
+            <h1>Lei Seca</h1>
+            <p class="brand-subtitle">Leitura ativa com uma mão</p>
+          </div>
+        </div>
+
+        <button type="button" id="btn-theme-home" class="icon-btn" aria-label="Alternar modo escuro" title="Alternar tema claro/escuro">
+          <span class="theme-icon-slot" aria-hidden="true"></span>
+        </button>
+      </header>
+
+      <!-- Barra de % de Conclusão Geral (sem metas diárias) -->
+      <section class="overall-card" aria-labelledby="overall-heading">
+        <div class="overall-top">
+          <h2 id="overall-heading" class="overall-label">Conclusão Geral</h2>
+          <div class="overall-stats">
+            <span id="overall-count" class="overall-count">0/0 artigos</span>
+            <span id="overall-percent" class="overall-percent">0%</span>
+          </div>
+        </div>
+
+        <div class="progress-track" role="progressbar" id="overall-progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Porcentagem de conclusão geral">
+          <div id="overall-fill-mastered" class="progress-fill-mastered" style="width: 0%"></div>
+          <div id="overall-fill-hard" class="progress-fill-hard" style="width: 0%"></div>
+        </div>
+
+        <div class="overall-legend" aria-live="polite">
+          <span class="legend-item">
+            <span class="legend-dot legend-dot--green" aria-hidden="true"></span>
+            <span id="count-dominado">0 dominados</span>
+          </span>
+          <span class="legend-item">
+            <span class="legend-dot legend-dot--amber" aria-hidden="true"></span>
+            <span id="count-dificil">0 esqueço fácil</span>
+          </span>
+          <span class="legend-item">
+            <span class="legend-dot legend-dot--gray" aria-hidden="true"></span>
+            <span id="count-nao-visto">0 não vistos</span>
+          </span>
+        </div>
+      </section>
+
+      <!-- Botão de destaque: Tiro Rápido (5 artigos) -->
+      <button type="button" id="btn-tiro-rapido" class="tiro-rapido-btn">
+        <span class="tiro-rapido-left">
+          <span class="tiro-rapido-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+            </svg>
+          </span>
+          <span>
+            <span class="tiro-rapido-title">Tiro Rápido (5 artigos)</span>
+            <span class="tiro-rapido-desc">Mistura matérias • Prioriza não vistos e difíceis</span>
+          </span>
+        </span>
+        <svg class="tiro-rapido-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="9 18 15 12 9 6"></polyline>
+        </svg>
+      </button>
+
+      <!-- Lista de Cards por Matéria -->
+      <section aria-labelledby="materias-heading">
+        <div class="section-header">
+          <h2 id="materias-heading" class="section-title">Matérias</h2>
+          <span id="materias-count" class="section-meta">Carregando...</span>
+        </div>
+
+        <div id="materias-list" class="materias-grid">
+          <div class="empty-state">Carregando artigos de lei seca...</div>
+        </div>
+      </section>
+
+      <!-- Persistência: Exportar / Importar Progresso em JSON -->
+      <section class="backup-section" aria-labelledby="backup-heading">
+        <div class="backup-header">
+          <h2 id="backup-heading" class="backup-title">Backup do Progresso</h2>
+          <span class="offline-pill">Salvo no aparelho</span>
+        </div>
+
+        <div class="backup-actions">
+          <button type="button" id="btn-exportar" class="secondary-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            Exportar JSON
+          </button>
+
+          <button type="button" id="btn-importar" class="secondary-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="17 8 12 3 7 8"></polyline>
+              <line x1="12" y1="3" x2="12" y2="15"></line>
+            </svg>
+            Importar JSON
+          </button>
+          <input type="file" id="input-importar" class="sr-only" accept=".json,application/json">
+        </div>
+      </section>
+    </main>
+
+    <!-- ====================================================================
+         TELA 2: LEITURA (1 artigo por tela + Zona do Polegar)
+         ==================================================================== -->
+    <section id="view-reader" class="view view--reader" aria-label="Leitura do artigo" hidden>
+      <!-- Topo compacto: Voltar, A-/A+, Tema -->
+      <header class="reader-topbar">
+        <button type="button" id="btn-voltar" class="back-btn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+          Matérias
+        </button>
+
+        <div class="reader-controls">
+          <div class="font-group" role="group" aria-label="Tamanho da fonte">
+            <button type="button" id="btn-font-decrease" class="font-btn" aria-label="Diminuir tamanho da fonte">A-</button>
+            <button type="button" id="btn-font-increase" class="font-btn" aria-label="Aumentar tamanho da fonte">A+</button>
+          </div>
+
+          <button type="button" id="btn-theme-reader" class="icon-btn" aria-label="Alternar modo escuro" title="Alternar tema claro/escuro">
+            <span class="theme-icon-slot" aria-hidden="true"></span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Interruptor Modo Lacuna -->
+      <div class="lacuna-bar">
+        <div class="lacuna-bar-info">
+          <div class="lacuna-bar-title-row">
+            <span id="lacuna-label" class="lacuna-bar-title">Modo Lacuna</span>
+            <button type="button" id="btn-reset-lacunas" class="lacuna-reset-btn" hidden>Revelar todas</button>
+          </div>
+          <span id="lacuna-sub" class="lacuna-bar-sub">Oculta prazos, números e termos-chave</span>
+        </div>
+
+        <button type="button" id="toggle-lacuna" class="switch-btn" role="switch" aria-checked="false" aria-labelledby="lacuna-label">
+          <span class="switch-thumb" aria-hidden="true"></span>
+        </button>
+      </div>
+
+      <!-- Card do Artigo (1 artigo por tela) -->
+      <article class="artigo-card" aria-live="polite">
+        <div class="artigo-meta">
+          <div class="artigo-meta-left">
+            <span id="reader-sigla" class="sigla-badge">CPP</span>
+            <span id="reader-session-mode" class="session-pill" hidden>Tiro Rápido</span>
+          </div>
+          <span id="reader-status-badge" class="status-badge status-badge--nao_visto">Não visto</span>
+        </div>
+
+        <header class="artigo-heading">
+          <h2 id="artigo-numero" class="artigo-numero">Art. 10</h2>
+          <p id="artigo-assunto" class="artigo-assunto">Assunto do artigo</p>
+        </header>
+
+        <div id="artigo-texto" class="artigo-texto"></div>
+      </article>
+
+      <!-- Accordion (sanfona) fechado por padrão: "Ver tradução e pegadinha" -->
+      <div class="accordion-card">
+        <button type="button" id="btn-accordion" class="accordion-trigger" aria-expanded="false" aria-controls="accordion-panel">
+          <span class="accordion-trigger-left">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="12" y1="16" x2="12" y2="12"></line>
+              <line x1="12" y1="8" x2="12.01" y2="8"></line>
+            </svg>
+            <span>Ver tradução e pegadinha</span>
+          </span>
+          <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="6 9 12 15 18 9"></polyline>
+          </svg>
+        </button>
+
+        <div id="accordion-panel" class="accordion-panel" hidden>
+          <div class="insight-block">
+            <h3 class="insight-label">Tradução em miúdos</h3>
+            <p id="artigo-comentario" class="insight-text"></p>
+          </div>
+
+          <div class="trap-box">
+            <h3 class="trap-label">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path>
+                <line x1="12" y1="9" x2="12" y2="13"></line>
+                <line x1="12" y1="17" x2="12.01" y2="17"></line>
+              </svg>
+              Pegadinha da banca
+            </h3>
+            <p id="artigo-pegadinha" class="insight-text"></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Aviso sutil no último artigo da sequência -->
+      <div id="sequence-end-card" class="sequence-end-card" hidden>
+        <span id="sequence-end-text" class="sequence-end-text">Último artigo desta sequência.</span>
+        <button type="button" id="btn-concluir-sequencia" class="sequence-end-btn">Concluir</button>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         BARRA FIXA INFERIOR — ZONA DO POLEGAR (Status + Anterior/Próximo)
+         ==================================================================== -->
+    <footer id="thumb-dock" class="thumb-dock" aria-label="Controles de status e navegação" hidden>
+      <div class="thumb-dock-inner">
+        <div class="status-grid" role="group" aria-label="Marcar domínio do artigo">
+          <button type="button" id="btn-status-nao_visto" class="status-btn status-btn--nao_visto" data-status="nao_visto" aria-pressed="true">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Não visto</span>
+          </button>
+
+          <button type="button" id="btn-status-dificil" class="status-btn status-btn--dificil" data-status="dificil" aria-pressed="false">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Esqueço fácil</span>
+          </button>
+
+          <button type="button" id="btn-status-dominado" class="status-btn status-btn--dominado" data-status="dominado" aria-pressed="false">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Dominado</span>
+          </button>
+        </div>
+
+        <div class="nav-row">
+          <button type="button" id="btn-anterior" class="nav-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+            <span>Anterior</span>
+          </button>
+
+          <button type="button" id="btn-indice-sequencia" class="nav-counter-btn" aria-label="Ver lista de artigos desta sequência" title="Tocar para escolher artigo">
+            <span id="dock-posicao">1 / 1</span>
+          </button>
+
+          <button type="button" id="btn-proximo" class="nav-btn">
+            <span>Próximo</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bottom Sheet para saltar direto entre artigos da sequência com o polegar -->
+    <div id="sheet-backdrop" class="sheet-backdrop" hidden>
+      <div class="sheet-dialog" role="dialog" aria-modal="true" aria-labelledby="sheet-title">
+        <div class="sheet-header">
+          <h2 id="sheet-title" class="sheet-title">Artigos da sequência</h2>
+          <button type="button" id="btn-fechar-sheet" class="sheet-close-btn">Fechar</button>
+        </div>
+        <div id="sheet-list" class="sheet-list"></div>
+      </div>
+    </div>
+
+    <!-- Notificação rápida (Toast) -->
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

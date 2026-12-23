@@ -1,0 +1,30 @@
+{
+  "materia": "Estatuto dos Funcionários Públicos de SP (Lei 10.261/68)",
+  "sigla": "LEIS-SP",
+  "artigos": [
+    {
+      "id": "LEIS-SP-12",
+      "numero": "Art. 12",
+      "assunto": "Ocupação temporária na falta de concursados",
+      "texto": "Artigo 12 - Não havendo candidato habilitado em concurso, os cargos vagos, isolados ou de carreira, só poderão ser ocupados no regime da legislação trabalhista, até o prazo máximo de 2 (dois) anos, considerando-se findo o contrato após esse período, vedada a recondução.",
+      "comentario": "Se não houver aprovados em concurso vigente, o Estado só pode preencher cargos vagos pelo regime trabalhista (CLT) por no máximo 2 anos. Ao fim desse período o contrato se encerra automaticamente, sem possibilidade de renovação.",
+      "pegadinha": "Dizer que é permitida uma única recondução por igual período (2 + 2 anos) ou afirmar que essa contratação temporária ocorre sob o regime estatutário."
+    },
+    {
+      "id": "LEIS-SP-52",
+      "numero": "Art. 52",
+      "assunto": "Prazo para Posse e prorrogação",
+      "texto": "Artigo 52 - A posse deverá verificar-se no prazo de 30 (trinta) dias, contados da data da publicação do ato de provimento do cargo, no órgão oficial.\n§ 1º - O prazo fixado neste artigo poderá ser prorrogado por mais 30 (trinta) dias, a requerimento do interessado.\n§ 2º - O prazo inicial para a posse do funcionário em férias ou licença, será contado da data em que voltar ao serviço.\n§ 3º - Se a posse não se der dentro do prazo, será tornado sem efeito o ato de provimento.",
+      "comentario": "O nomeado tem 30 dias a partir da publicação oficial para tomar posse, prorrogáveis por mais 30 dias se ele requerer. Se perder o prazo da posse, ainda não há vínculo: o ato de nomeação é apenas tornado sem efeito.",
+      "pegadinha": "Afirmar que quem não toma posse no prazo legal sofre exoneração ou demissão — na verdade, o ato de provimento é tornado sem efeito (exoneração ocorre quando toma posse e não entra em exercício)."
+    },
+    {
+      "id": "LEIS-SP-65",
+      "numero": "Art. 65",
+      "assunto": "Exercício fora da repartição de lotação",
+      "texto": "Artigo 65 - Nenhum funcionário poderá ter exercício em serviço ou repartição diferente daquela em que estiver lotado, salvo nos casos previstos nesta lei, ou mediante autorização do Governador.",
+      "comentario": "Em regra, o servidor estadual deve trabalhar exclusivamente na unidade onde está lotado. Só existem duas exceções: hipóteses expressas no próprio Estatuto ou autorização direta do Governador do Estado.",
+      "pegadinha": "Trocar a autorização do Governador pela autorização do Secretário de Estado, do Diretor de Departamento ou do superior imediato da repartição."
+    }
+  ]
+}

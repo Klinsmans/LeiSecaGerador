@@ -1,0 +1,30 @@
+{
+  "materia": "Código de Processo Penal",
+  "sigla": "CPP",
+  "artigos": [
+    {
+      "id": "CPP-10",
+      "numero": "Art. 10",
+      "assunto": "Prazo para conclusão do Inquérito Policial",
+      "texto": "Art. 10. O inquérito deverá terminar no prazo de 10 dias, se o indiciado tiver sido preso em flagrante, ou estiver preso preventivamente, contado o prazo, nesta hipótese, a partir do dia em que se executar a ordem de prisão, ou no prazo de 30 dias, quando estiver solto, mediante fiança ou sem ela.\n§ 1º A autoridade fará minucioso relatório do que tiver sido apurado e enviará os autos ao juiz competente.\n§ 2º No relatório poderá a autoridade indicar testemunhas que não tiverem sido inquiridas, mencionando o lugar onde possam ser encontradas.\n§ 3º Quando o fato for de difícil elucidação, e o indiciado estiver solto, a autoridade poderá requerer ao juiz a devolução dos autos, para ulteriores diligências, que serão realizadas no prazo marcado pelo juiz.",
+      "comentario": "Regra geral do CPP para encerrar o inquérito: 10 dias se o investigado estiver preso (contados da execução da prisão) e 30 dias se estiver solto. Só cabe pedido de devolução para novas diligências (§ 3º) se o indiciado estiver solto.",
+      "pegadinha": "As bancas costumam inverter os prazos (15 dias para preso) ou afirmar que o prazo de 10 dias do preso no CPP pode ser prorrogado pelo delegado, ou ainda que o prazo conta da expedição do mandado em vez da execução da prisão."
+    },
+    {
+      "id": "CPP-46",
+      "numero": "Art. 46",
+      "assunto": "Prazo para oferecimento da Denúncia pelo MP",
+      "texto": "Art. 46. O prazo para oferecimento da denúncia, estando o réu preso, será de 5 dias, contado da data em que o órgão do Ministério Público receber os autos do inquérito policial, e de 15 dias, se o réu estiver solto ou afiançado. No último caso, se houver devolução do inquérito à autoridade policial (art. 16), contar-se-á o prazo da data em que o órgão do Ministério Público receber novamente os autos.",
+      "comentario": "Define o prazo para o Ministério Público apresentar a denúncia após receber o inquérito: 5 dias para réu preso e 15 dias para réu solto ou afiançado. Se o MP devolver o IP à polícia para diligências imprescindíveis, o prazo zera e recomeça ao receber os autos de volta.",
+      "pegadinha": "Trocar os prazos da denúncia (5 e 15 dias) pelos prazos do inquérito policial (10 e 30 dias), ou dizer que réu afiançado tem o mesmo prazo de 5 dias aplicável ao réu preso."
+    },
+    {
+      "id": "CPP-799",
+      "numero": "Art. 799",
+      "assunto": "Prazo do Escrivão para execução de atos",
+      "texto": "Art. 799. O escrivão, sob pena de multa de cinqüenta a quinhentos mil-réis e, na reincidência, suspensão até 30 (trinta) dias, executará dentro do prazo de 2 (dois) dias os atos determinados em lei ou ordenados pelo juiz.",
+      "comentario": "O escrivão tem o prazo geral de 2 dias para cumprir os atos previstos na lei ou determinados pelo juiz. O descumprimento gera multa e, em caso de reincidência, suspensão disciplinar de até 30 dias.",
+      "pegadinha": "Trocar o prazo de execução de 2 dias por 5 dias ou 24 horas, ou afirmar que a pena de suspensão de até 30 dias já se aplica na primeira falta, sem exigir reincidência."
+    }
+  ]
+}
