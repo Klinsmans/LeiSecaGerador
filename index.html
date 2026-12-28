@@ -284,6 +284,15 @@
           <h2 id="sheet-title" class="sheet-title">Artigos da sequência</h2>
           <button type="button" id="btn-fechar-sheet" class="sheet-close-btn">Fechar</button>
         </div>
+        <div class="sheet-tools">
+          <input type="search" id="sheet-search" class="sheet-search-input" placeholder="Buscar artigo ou tema (ex: 366, citação)..." autocomplete="off">
+          <div class="sheet-filters" role="group" aria-label="Filtrar artigos por status">
+            <button type="button" class="sheet-filter-chip" data-filter="todos" aria-pressed="true">Todos</button>
+            <button type="button" class="sheet-filter-chip" data-filter="dificil" aria-pressed="false">Esqueço fácil</button>
+            <button type="button" class="sheet-filter-chip" data-filter="nao_visto" aria-pressed="false">Não vistos</button>
+            <button type="button" class="sheet-filter-chip" data-filter="dominado" aria-pressed="false">Dominados</button>
+          </div>
+        </div>
         <div id="sheet-list" class="sheet-list"></div>
       </div>
     </div>

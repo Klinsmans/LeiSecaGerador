@@ -31,20 +31,23 @@
    * 4. Espécies de pena e cumulatividade de multa ("reclusão", "detenção", "e multa", "ou multa", "além da multa")
    * 5. Termos-chave de pegadinhas de banca (salvo, exceto, vedado, obrigatório, sempre, nunca, juiz, escrivão, de ofício, culposo, etc.)
    */
-  const NUM_EXTENSO = '(?:um|uma|dois|duas|três|quatro|cinco|seis|sete|oito|nove|dez|onze|doze|quinze|vinte|trinta|quarenta(?:\\s+e\\s+oito)?|cinquenta|cinqüenta|sessenta|setenta(?:\\s+e\\s+duas)?|oitenta|noventa|cem|cento\\s+e\\s+oitenta)';
+  const NUM_EXTENSO = '(?:um|uma|dois|duas|três|quatro|cinco|seis|sete|oito|nove|dez|onze|doze|quinze|dezessete|dezoito|dezenove|vinte(?:\\s+e\\s+um|\\s+e\\s+cinco)?|trinta|quarenta(?:\\s+e\\s+oito)?|cinquenta|cinqüenta|sessenta|setenta(?:\\s+e\\s+duas)?|oitenta|noventa|cem|cento\\s+e\\s+oitenta)';
   const NUM_TOKEN = `(?:\\d+(?:\\s*\\([^)\\n]{1,35}\\))?|${NUM_EXTENSO})`;
-  const UNIDADE_TEMPO = '(?:dias?\\s+úteis|dias?\\s+corridos|dias?|meses|mês|anos?|horas?|minutos?|salários?-mínimos?|vezes|por\\s+cento|%)';
+  const UNIDADE_TEMPO = '(?:dias?\\s+úteis|dias?\\s+corridos|dias?|meses|mês|anos?|horas?|minutos?|salários?-mínimos?|vezes|por\\s+cento|%|testemunhas?|jurados?|peritos?|recusas?)';
 
   const LACUNA_REGEX = new RegExp(
     '(?<![\\p{L}\\p{N}])(' +
       `${NUM_TOKEN}\\s+${UNIDADE_TEMPO}\\s+a\\s+${NUM_TOKEN}\\s+${UNIDADE_TEMPO}` +
       `|${NUM_TOKEN}\\s+a\\s+${NUM_TOKEN}\\s+${UNIDADE_TEMPO}` +
       `|${NUM_TOKEN}\\s+${UNIDADE_TEMPO}` +
+      '|\\d+\\s*\\([\\p{L}\\s]{2,30}\\)' +
       '|\\d+\\/\\d+(?:\\s*\\([^)\\n]{1,25}\\))?' +
+      '|(?:primeiro|segundo|terceiro|quarto|\\d+[º°])\\s+grau' +
       '|arts\\.\\s*\\d+\\s+a\\s+\\d+' +
       '|um\\s+terço\\s+até\\s+a\\s+metade|sexta\\s+parte|terça\\s+parte|um\\s+terço|dois\\s+terços|três\\s+quartos|metade|dobro|triplo' +
       '|reclusão|detenção|(?:e|ou|além\\s+da)\\s+multa' +
-      '|de\\s+ofício|sentença\\s+irrecorrível|sem\\s+remuneração|culposamente|culpos[oa]s?|salvo|exceto|exceção|ressalvad[oa]s?|vedad[oa]s?|proibid[oa]s?|vedar|obrigatóri[oa]s?|obrigatoriamente|facultativ[oa]s?|facultad[oa]s?|sempre|nunca|jamais|somente|apenas|exclusivamente|independentemente|independerá|juiz(?:a|es)?|escriv(?:ão|ã|ães)' +
+      '|carta\\s+rogatória|carta\\s+precatória|carta\\s+testemunhável|recurso\\s+em\\s+sentido\\s+estrito|apelação|absolvição\\s+sumária|impronúncia|pronúncia|por\\s+hora\\s+certa|hora\\s+certa|por\\s+edital|por\\s+mandado|por\\s+intermédio\\s+do\\s+chefe|pessoalmente|procedimento\\s+(?:ordinário|sumário|sumaríssimo)|Ministério\\s+Público' +
+      '|de\\s+ofício|sentença\\s+irrecorrível|sem\\s+remuneração|culposamente|culpos[oa]s?|salvo|exceto|exceção|ressalvad[oa]s?|vedad[oa]s?|proibid[oa]s?|vedar|não\\s+poder(?:á|ão)|nenhum(?:a)?|obrigatóri[oa]s?|obrigatoriamente|facultativ[oa]s?|facultad[oa]s?|sempre|nunca|jamais|somente|apenas|exclusivamente|independentemente|independerá|ju[ií]z(?:a|es)?|escriv(?:ão|ã|ães)' +
     ')(?![\\p{L}\\p{N}])',
     'giu'
   );
@@ -72,6 +75,7 @@
       fila: [], // Array de objetos artigo
       indiceAtual: 0
     },
+    sheetFilter: 'todos',
     toastTimer: null
   };
 
@@ -135,6 +139,8 @@
     // Bottom Sheet & Toast
     dom.sheetBackdrop = document.getElementById('sheet-backdrop');
     dom.sheetTitle = document.getElementById('sheet-title');
+    dom.sheetSearch = document.getElementById('sheet-search');
+    dom.sheetFilterChips = document.querySelectorAll('.sheet-filter-chip');
     dom.sheetList = document.getElementById('sheet-list');
     dom.btnFecharSheet = document.getElementById('btn-fechar-sheet');
     dom.toast = document.getElementById('toast');
@@ -863,15 +869,42 @@
         ? 'Tiro Rápido (5 artigos)'
         : state.sessao.titulo;
 
+    if (dom.sheetSearch) {
+      dom.sheetSearch.value = '';
+    }
+    state.sheetFilter = 'todos';
+    dom.sheetFilterChips.forEach((chip) => {
+      chip.setAttribute('aria-pressed', String(chip.dataset.filter === 'todos'));
+    });
+
+    renderizarListaSheet({ rolarParaAtual: true });
+    dom.sheetBackdrop.hidden = false;
+  }
+
+  function renderizarListaSheet({ rolarParaAtual = false } = {}) {
     dom.sheetList.innerHTML = '';
+    const termoBusca = (dom.sheetSearch?.value || '').trim().toLowerCase();
+    const filtroStatus = state.sheetFilter;
+
+    let itemAtualEl = null;
+    let exibidos = 0;
 
     state.sessao.fila.forEach((art, idx) => {
       const st = obterStatusArtigo(art.id);
+      if (filtroStatus !== 'todos' && st !== filtroStatus) return;
+
+      if (termoBusca) {
+        const alvo = `${art.numero} ${art.assunto} ${art.sigla}`.toLowerCase();
+        if (!alvo.includes(termoBusca)) return;
+      }
+
+      exibidos += 1;
       const btn = document.createElement('button');
       btn.type = 'button';
       btn.className = 'sheet-item';
       if (idx === state.sessao.indiceAtual) {
         btn.setAttribute('aria-current', 'true');
+        itemAtualEl = btn;
       }
 
       const main = document.createElement('div');
@@ -901,7 +934,16 @@
       dom.sheetList.appendChild(btn);
     });
 
-    dom.sheetBackdrop.hidden = false;
+    if (exibidos === 0) {
+      const vazio = document.createElement('div');
+      vazio.className = 'empty-state';
+      vazio.textContent = 'Nenhum artigo encontrado para este filtro.';
+      dom.sheetList.appendChild(vazio);
+    } else if (rolarParaAtual && itemAtualEl) {
+      requestAnimationFrame(() => {
+        itemAtualEl.scrollIntoView({ block: 'center', behavior: 'instant' });
+      });
+    }
   }
 
   function fecharSheet() {
@@ -1077,6 +1119,18 @@
     dom.btnFecharSheet.addEventListener('click', fecharSheet);
     dom.sheetBackdrop.addEventListener('click', (e) => {
       if (e.target === dom.sheetBackdrop) fecharSheet();
+    });
+    if (dom.sheetSearch) {
+      dom.sheetSearch.addEventListener('input', () => renderizarListaSheet());
+    }
+    dom.sheetFilterChips.forEach((chip) => {
+      chip.addEventListener('click', () => {
+        state.sheetFilter = chip.dataset.filter || 'todos';
+        dom.sheetFilterChips.forEach((c) => {
+          c.setAttribute('aria-pressed', String(c === chip));
+        });
+        renderizarListaSheet();
+      });
     });
 
     // Gesto nativo de voltar no celular (Android/iOS)

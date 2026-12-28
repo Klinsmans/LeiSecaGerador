@@ -1455,6 +1455,56 @@ input:focus-visible {
   font-weight: 650;
 }
 
+.sheet-tools {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sheet-search-input {
+  width: 100%;
+  height: 40px;
+  padding: 0 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-subtle);
+  color: var(--text-primary);
+  font-size: 0.86rem;
+}
+
+.sheet-search-input::placeholder {
+  color: var(--text-muted);
+}
+
+.sheet-filters {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  padding-bottom: 2px;
+  scrollbar-width: none;
+}
+
+.sheet-filters::-webkit-scrollbar {
+  display: none;
+}
+
+.sheet-filter-chip {
+  padding: 5px 10px;
+  border-radius: var(--radius-pill);
+  background-color: var(--bg-subtle);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+  font-size: 0.76rem;
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+.sheet-filter-chip[aria-pressed="true"] {
+  background-color: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-contrast);
+}
+
 .sheet-list {
   overflow-y: auto;
   display: flex;
