@@ -1,0 +1,430 @@
+{
+  "materia": "Direito Penal",
+  "sigla": "CP",
+  "artigos": [
+    {
+      "id": "CP-293",
+      "numero": "Art. 293",
+      "assunto": "Falsificação de papéis públicos",
+      "texto": "Art. 293 - Falsificar, fabricando-os ou alterando-os:\nI - selo destinado a controle tributário, papel selado ou qualquer papel de emissão legal destinado à arrecadação de tributo; (Redação dada pela Lei nº 11.035, de 2004)\nII - papel de crédito público que não seja moeda de curso legal;\nIII - vale postal;\nIV - cautela de penhor, caderneta de depósito de caixa econômica ou de outro estabelecimento mantido por entidade de direito público;\nV - talão, recibo, guia, alvará ou qualquer outro documento relativo a arrecadação de rendas públicas ou a depósito ou caução por que o poder público seja responsável;\nVI - bilhete, passe ou conhecimento de empresa de transporte administrada pela União, por Estado ou por Município:\nPena - reclusão, de dois a oito anos, e multa.\n§ 1º Incorre na mesma pena quem: (Redação dada pela Lei nº 11.035, de 2004)\nI - usa, guarda, possui ou detém qualquer dos papéis falsificados a que se refere este artigo; (Incluído pela Lei nº 11.035, de 2004)\nII - importa, exporta, adquire, vende, troca, cede, empresta, guarda, fornece ou restitui à circulação selo falsificado destinado a controle tributário; (Incluído pela Lei nº 11.035, de 2004)\nIII - importa, exporta, adquire, vende, expõe à venda, mantém em depósito, guarda, troca, cede, empresta, fornece, porta ou, de qualquer forma, utiliza em proveito próprio ou alheio, no exercício de atividade comercial ou industrial, produto ou mercadoria: (Incluído pela Lei nº 11.035, de 2004)\na) em que tenha sido aplicado selo que se destine a controle tributário, falsificado; (Incluído pela Lei nº 11.035, de 2004)\nb) sem selo oficial, nos casos em que a legislação tributária determina a obrigatoriedade de sua aplicação. (Incluído pela Lei nº 11.035, de 2004)\n§ 2º - Suprimir, em qualquer desses papéis, quando legítimos, com o fim de torná-los novamente utilizáveis, carimbo ou sinal indicativo de sua inutilização:\nPena - reclusão, de um a quatro anos, e multa.\n§ 3º Incorre na mesma pena quem usa, depois de alterado, qualquer dos papéis a que se refere o parágrafo anterior.\n§ 4º - Quem usa ou restitui à circulação, embora recebido de boa-fé, qualquer dos papéis falsificados ou alterados, a que se referem este artigo e o seu § 2º, depois de conhecer a falsidade ou alteração, incorre na pena de detenção, de seis meses a dois anos, ou multa.\n§ 5º Equipara-se a atividade comercial, para os fins do inciso III do § 1º, qualquer forma de comércio irregular ou clandestino, inclusive o exercido em vias, praças ou outros logradouros públicos e em residências. (Incluído pela Lei nº 11.035, de 2004)",
+      "comentario": "Pune quem fabrica ou altera papéis emitidos pelo poder público (como selos tributários, vales postais, guias de arrecadação e bilhetes de transporte estatal), além de quem negocia mercadorias com selo falso ou sem selo obrigatório. Também prevê penas menores para quem apaga sinal de inutilização ou repassa papel falso recebido de boa-fé após descobrir a fraude.",
+      "pegadinha": "A Vunesp costuma trocar 'que não seja moeda de curso legal' (inciso II), tentar excluir o comércio irregular/clandestino em residências (§ 5º) ou confundir a pena da forma privilegiada de boa-fé (§ 4º: detenção de 6 meses a 2 anos, ou multa) com a pena do caput (reclusão de 2 a 8 anos, e multa)."
+    },
+    {
+      "id": "CP-294",
+      "numero": "Art. 294",
+      "assunto": "Petrechos de falsificação",
+      "texto": "Art. 294 - Fabricar, adquirir, fornecer, possuir ou guardar objeto especialmente destinado à falsificação de qualquer dos papéis referidos no artigo anterior:\nPena - reclusão, de um a três anos, e multa.",
+      "comentario": "É um crime obstáculo que pune atos preparatórios: basta fabricar, comprar, guardar ou possuir qualquer objeto feito especialmente para falsificar os papéis públicos listados no Art. 293, mesmo antes de fabricar o papel falso.",
+      "pegadinha": "A Vunesp costuma dizer que o crime só se aplica a petrechos de moeda falsa (que está no Art. 291, fora do edital) ou exigir que o objeto tenha sido efetivamente usado na falsificação, quando a simples posse ou guarda já consuma o crime."
+    },
+    {
+      "id": "CP-295",
+      "numero": "Art. 295",
+      "assunto": "Aumento de pena por funcionário público",
+      "texto": "Art. 295 - Se o agente é funcionário público, e comete o crime prevalecendo-se do cargo, aumenta-se a pena de sexta parte.",
+      "comentario": "Aumenta a pena dos crimes do capítulo (Arts. 293 e 294) em 1/6 quando o autor é funcionário público e usa das facilidades do próprio cargo para praticar a falsificação.",
+      "pegadinha": "A banca frequentemente troca a fração de 'sexta parte' (1/6) por 'um terço' (1/3) ou 'metade', e tenta enganar dizendo que basta o agente ser funcionário público — exige-se que ele cometa o crime prevalecendo-se do cargo."
+    },
+    {
+      "id": "CP-296",
+      "numero": "Art. 296",
+      "assunto": "Falsificação do selo ou sinal público",
+      "texto": "Art. 296 - Falsificar, fabricando-os ou alterando-os:\nI - selo público destinado a autenticar atos oficiais da União, de Estado ou de Município;\nII - selo ou sinal atribuído por lei a entidade de direito público, ou a autoridade, ou sinal público de tabelião:\nPena - reclusão, de dois a seis anos, e multa.\n§ 1º - Incorre nas mesmas penas:\nI - quem faz uso do selo ou sinal falsificado;\nII - quem utiliza indevidamente o selo ou sinal verdadeiro em prejuízo de outrem ou em proveito próprio ou alheio.\nIII - quem altera, falsifica ou faz uso indevido de marcas, logotipos, siglas ou quaisquer outros símbolos utilizados ou identificadores de órgãos ou entidades da Administração Pública. (Incluído pela Lei nº 9.983, de 2000)\n§ 2º - Se o agente é funcionário público, e comete o crime prevalecendo-se do cargo, aumenta-se a pena de sexta parte.",
+      "comentario": "Pune a falsificação ou o uso indevido de selos oficiais que autenticam atos públicos (inclusive sinal público de tabelião), bem como o uso indevido de selo verdadeiro ou de logotipos e siglas de órgãos públicos.",
+      "pegadinha": "A Vunesp costuma cobrar o § 1º, II (uso indevido de selo VERDADEIRO — não precisa ser falso — desde que em prejuízo alheio ou proveito próprio/alheio) e o § 1º, III (logotipos e siglas da Administração Pública). Também costuma alterar a fração de aumento do § 2º (sexta parte)."
+    },
+    {
+      "id": "CP-297",
+      "numero": "Art. 297",
+      "assunto": "Falsificação de documento público",
+      "texto": "Art. 297 - Falsificar, no todo ou em parte, documento público, ou alterar documento público verdadeiro:\nPena - reclusão, de dois a seis anos, e multa.\n§ 1º - Se o agente é funcionário público, e comete o crime prevalecendo-se do cargo, aumenta-se a pena de sexta parte.\n§ 2º - Para os efeitos penais, equiparam-se a documento público o emanado de entidade paraestatal, o título ao portador ou transmissível por endosso, as ações de sociedade comercial, os livros mercantis e o testamento particular.\n§ 3º Nas mesmas penas incorre quem insere ou faz inserir: (Incluído pela Lei nº 9.983, de 2000)\nI - na folha de pagamento ou em documento de informações que seja destinado a fazer prova perante a previdência social, pessoa que não possua a qualidade de segurado obrigatório; (Incluído pela Lei nº 9.983, de 2000)\nII - na Carteira de Trabalho e Previdência Social do empregado ou em documento que deva produzir efeito perante a previdência social, declaração falsa ou diversa da que deveria ter sido escrita; (Incluído pela Lei nº 9.983, de 2000)\nIII - em documento contábil ou em qualquer outro documento relacionado com as obrigações da empresa perante a previdência social, declaração falsa ou diversa da que deveria ter constado. (Incluído pela Lei nº 9.983, de 2000)\n§ 4º Nas mesmas penas incorre quem omite, nos documentos mencionados no § 3º, nome do segurado e seus dados pessoais, a remuneração, a vigência do contrato de trabalho ou de prestação de serviços. (Incluído pela Lei nº 9.983, de 2000)",
+      "comentario": "Pune a falsidade material (criar falso ou alterar verdadeiro) de documento público, além de equiparar certos documentos privados importantes (como testamento particular e cheques/títulos endossáveis) a documentos públicos. Também pune fraudes e omissões em CTPS e documentos ligados à Previdência Social.",
+      "pegadinha": "Campeão de provas da Vunesp: o § 2º equipara o TESTAMENTO PARTICULAR, os livros mercantis, as ações de sociedade comercial e os títulos transmissíveis por endosso (como cheque) a documento PÚBLICO — a banca adora jogá-los no Art. 298 (documento particular). Atenção também aos §§ 3º e 4º (falsidade previdenciária está no 297, e não no 299)."
+    },
+    {
+      "id": "CP-298",
+      "numero": "Art. 298",
+      "assunto": "Falsificação de documento particular",
+      "texto": "Art. 298 - Falsificar, no todo ou em parte, documento particular ou alterar documento particular verdadeiro:\nPena - reclusão, de um a cinco anos, e multa.\nFalsificação de cartão (Incluído pela Lei nº 12.737, de 2012)\nParágrafo único. Para fins do disposto no caput, equipara-se a documento particular o cartão de crédito ou débito. (Incluído pela Lei nº 12.737, de 2012)",
+      "comentario": "Pune a falsificação total ou parcial, ou a alteração, de documentos privados que não sejam equiparados a públicos. Por previsão expressa, a clonagem ou falsificação de cartão de crédito ou débito se enquadra aqui.",
+      "pegadinha": "A Vunesp adora trocar a equiparação do parágrafo único dizendo que cartão de crédito ou débito se equipara a documento PÚBLICO (errado: é documento PARTICULAR), ou misturar com o testamento particular (que é equiparado a público no Art. 297, § 2º). Note também que o Art. 298 não traz causa de aumento de 1/6 para funcionário público."
+    },
+    {
+      "id": "CP-299",
+      "numero": "Art. 299",
+      "assunto": "Falsidade ideológica",
+      "texto": "Art. 299 - Omitir, em documento público ou particular, declaração que dele devia constar, ou nele inserir ou fazer inserir declaração falsa ou diversa da que devia ser escrita, com o fim de prejudicar direito, criar obrigação ou alterar a verdade sobre fato juridicamente relevante:\nPena - reclusão, de um a cinco anos, e multa, se o documento é público, e reclusão de um a três anos, e multa, de quinhentos mil réis a cinco contos de réis, se o documento é particular. (Vide Lei nº 7.209, de 1984)\nParágrafo único - Se o agente é funcionário público, e comete o crime prevalecendo-se do cargo, ou se a falsificação ou alteração é de assentamento de registro civil, aumenta-se a pena de sexta parte.",
+      "comentario": "Aqui o documento é fisicamente verdadeiro, mas o seu conteúdo é mentiroso (por omissão ou inserção de declaração falsa) sobre fato juridicamente relevante. A pena varia conforme o documento seja público ou particular, com aumento de 1/6 em casos específicos.",
+      "pegadinha": "A Vunesp cobra muito o parágrafo único: o aumento de sexta parte aplica-se tanto ao funcionário público que se prevalece do cargo quanto à falsificação ou alteração de ASSENTAMENTO DE REGISTRO CIVIL (mesmo praticada por particular). A banca também costuma confundir falsidade ideológica (conteúdo falso, Art. 299) com falsidade material (forma alterada, Arts. 297/298)."
+    },
+    {
+      "id": "CP-300",
+      "numero": "Art. 300",
+      "assunto": "Falso reconhecimento de firma ou letra",
+      "texto": "Art. 300 - Reconhecer, como verdadeira, no exercício de função pública, firma ou letra que o não seja:\nPena - reclusão, de um a cinco anos, e multa, se o documento é público; e de um a três anos, e multa, se o documento é particular.",
+      "comentario": "Crime próprio de quem exerce função pública (como tabeliães e escreventes autorizados) que certifica como verdadeira uma assinatura ou caligrafia que sabe ser falsa.",
+      "pegadinha": "A Vunesp costuma afirmar que a pena é única (ignorando a diferença entre documento público, 1 a 5 anos, e particular, 1 a 3 anos) ou sugerir que admite modalidade culposa (não admite: exige dolo, ou seja, saber que a firma/letra não é verdadeira)."
+    },
+    {
+      "id": "CP-301",
+      "numero": "Art. 301",
+      "assunto": "Certidão ou atestado ideologicamente falso e falsidade material",
+      "texto": "Art. 301 - Atestar ou certificar falsamente, em razão de função pública, fato ou circunstância que habilite alguém a obter cargo público, isenção de ônus ou de serviço de caráter público, ou qualquer outra vantagem:\nPena - detenção, de dois meses a um ano.\nFalsidade material de atestado ou certidão\n§ 1º - Falsificar, no todo ou em parte, atestado ou certidão, ou alterar o teor de certidão ou de atestado verdadeiro, para prova de fato ou circunstância que habilite alguém a obter cargo público, isenção de ônus ou de serviço de caráter público, ou qualquer outra vantagem:\nPena - detenção, de três meses a dois anos.\n§ 2º - Se o crime é praticado com o fim de lucro, aplica-se, além da pena privativa de liberdade, a de multa.",
+      "comentario": "O caput pune o funcionário público que emite atestado ou certidão com informação falsa para gerar vantagem ou isenção pública (falsidade ideológica). O § 1º pune qualquer pessoa que falsifica materialmente atestado ou certidão para os mesmos fins.",
+      "pegadinha": "Pegadinha clássica da Vunesp: o caput é crime próprio (em razão de função pública) e tem pena MENOR (2 meses a 1 ano) do que o § 1º (crime comum, pena de 3 meses a 2 anos). Além disso, o caput e o § 1º NÃO têm multa por padrão — a multa só é aplicada se houver FIM DE LUCRO (§ 2º)."
+    },
+    {
+      "id": "CP-302",
+      "numero": "Art. 302",
+      "assunto": "Falsidade de atestado médico",
+      "texto": "Art. 302 - Dar o médico, no exercício da sua profissão, atestado falso:\nPena - detenção, de um mês a um ano.\nParágrafo único - Se o crime é cometido com o fim de lucro, aplica-se também multa.",
+      "comentario": "Pune exclusivamente o médico que, no exercício da profissão, fornece atestado com conteúdo falso. Se cobrar ou agir visando ganho financeiro, soma-se a pena de multa.",
+      "pegadinha": "A Vunesp costuma colocar dentista, enfermeiro ou psicólogo no enunciado para testar que o crime é próprio de MÉDICO (outros profissionais respondem por falsidade ideológica, Art. 299). Também testa que a multa só incide quando há fim de lucro."
+    },
+    {
+      "id": "CP-303",
+      "numero": "Art. 303",
+      "assunto": "Reprodução ou adulteração de selo ou peça filatélica",
+      "texto": "Art. 303 - Reproduzir ou alterar selo ou peça filatélica que tenha valor para coleção, salvo quando a reprodução ou a alteração está visivelmente anotada na face ou no verso do selo ou peça:\nPena - detenção, de um a três anos, e multa.\nParágrafo único - Na mesma pena incorre quem, para fins de comércio, faz uso do selo ou peça filatélica.",
+      "comentario": "Pune quem copia ou adultera selos antigos de coleção sem indicar claramente na frente ou no verso que se trata de reprodução ou alteração, bem como quem comercializa essas peças.",
+      "pegadinha": "A banca costuma trocar a exceção ('visivelmente anotada na face ou no verso') dizendo que a anotação precisa estar obrigatoriamente na face, ou omitir no parágrafo único que o uso só é punido se for 'para fins de comércio'."
+    },
+    {
+      "id": "CP-304",
+      "numero": "Art. 304",
+      "assunto": "Uso de documento falso",
+      "texto": "Art. 304 - Fazer uso de qualquer dos papéis falsificados ou alterados, a que se referem os arts. 297 a 302:\nPena - a cominada à falsificação ou à alteração.",
+      "comentario": "Pune quem utiliza como verdadeiro qualquer documento falsificado ou alterado previsto nos Arts. 297 a 302. A pena é exatamente a mesma prevista para quem falsificou ou alterou aquele tipo de documento.",
+      "pegadinha": "A Vunesp costuma alterar o intervalo dos artigos citados (o Art. 304 remete apenas aos Arts. 297 a 302, deixando de fora o 296 e o 303) ou inventar uma pena fixa própria, esquecendo que é crime remetido cuja pena é a mesma da falsificação ou alteração."
+    },
+    {
+      "id": "CP-305",
+      "numero": "Art. 305",
+      "assunto": "Supressão de documento",
+      "texto": "Art. 305 - Destruir, suprimir ou ocultar, em benefício próprio ou de outrem, ou em prejuízo alheio, documento público ou particular verdadeiro, de que não podia dispor:\nPena - reclusão, de dois a seis anos, e multa, se o documento é público, e reclusão, de um a cinco anos, e multa, se o documento é particular.",
+      "comentario": "Pune quem destrói, elimina ou esconde um documento verdadeiro (público ou particular) do qual não tinha o direito de se desfazer, com a intenção de obter benefício ou causar prejuízo a alguém.",
+      "pegadinha": "Duas travas que a Vunesp adora retirar ou trocar: o documento tem que ser VERDADEIRO (destruir documento falso não configura Art. 305) e o agente NÃO PODIA DISPOR dele. Além disso, exige finalidade específica (benefício próprio/de outrem ou prejuízo alheio)."
+    },
+    {
+      "id": "CP-307",
+      "numero": "Art. 307",
+      "assunto": "Falsa identidade",
+      "texto": "Art. 307 - Atribuir-se ou atribuir a terceiro falsa identidade para obter vantagem, em proveito próprio ou alheio, ou para causar dano a outrem:\nPena - detenção, de três meses a um ano, ou multa, se o fato não constitui elemento de crime mais grave.",
+      "comentario": "Pune quem mente sobre a própria identidade ou a de outra pessoa (sem apresentar documento alheio) para conseguir vantagem ou prejudicar alguém. É crime subsidiário: só se aplica se não fizer parte de um crime mais grave (como estelionato).",
+      "pegadinha": "A Vunesp cobra bastante que o crime é subsidiário ('se o fato não constitui elemento de crime mais grave') e também a Súmula 522 do STJ: dar nome falso à polícia para esconder antecedentes ou mandado de prisão É crime de falsa identidade (não é protegido pela autodefesa)."
+    },
+    {
+      "id": "CP-308",
+      "numero": "Art. 308",
+      "assunto": "Uso ou cessão de documento de identidade alheia",
+      "texto": "Art. 308 - Usar, como próprio, passaporte, título de eleitor, caderneta de reservista ou qualquer documento de identidade alheia ou ceder a outrem, para que dele se utilize, documento dessa natureza, próprio ou de terceiro:\nPena - detenção, de quatro meses a dois anos, e multa, se o fato não constitui elemento de crime mais grave.",
+      "comentario": "Pune tanto quem usa documento de identidade verdadeiro pertencente a outra pessoa como se fosse seu, quanto quem empresta/cede documento próprio ou de terceiro para que outra pessoa o utilize. Também é subsidiário a crimes mais graves.",
+      "pegadinha": "Diferença que a Vunesp explora entre 307 e 308: no 308 há uso ou cessão de DOCUMENTO verdadeiro de identidade (e a pena é mais alta: detenção de 4 meses a 2 anos, e multa — cumulativa, enquanto no 307 é 'ou multa'). Além disso, quem cede o PRÓPRIO documento também responde pelo Art. 308."
+    },
+    {
+      "id": "CP-311-A",
+      "numero": "Art. 311-A",
+      "assunto": "Fraudes em certames de interesse público",
+      "texto": "Art. 311-A. Utilizar ou divulgar, indevidamente, com o fim de beneficiar a si ou a outrem, ou de comprometer a credibilidade do certame, conteúdo sigiloso de: (Incluído pela Lei 12.550, de 2011)\nI - concurso público; (Incluído pela Lei 12.550, de 2011)\nII - avaliação ou exame públicos; (Incluído pela Lei 12.550, de 2011)\nIII - processo seletivo para ingresso no ensino superior; ou (Incluído pela Lei 12.550, de 2011)\nIV - exame ou processo seletivo previstos em lei: (Incluído pela Lei 12.550, de 2011)\nPena - reclusão, de 1 (um) a 4 (quatro) anos, e multa. (Incluído pela Lei 12.550, de 2011)\n§ 1º Nas mesmas penas incorre quem permite ou facilita, por qualquer meio, o acesso de pessoas não autorizadas às informações mencionadas no caput. (Incluído pela Lei 12.550, de 2011)\n§ 2º Se da ação ou omissão resulta dano à administração pública: (Incluído pela Lei 12.550, de 2011)\nPena - reclusão, de 2 (dois) a 6 (seis) anos, e multa. (Incluído pela Lei 12.550, de 2011)\n§ 3º Aumenta-se a pena de 1/3 (um terço) se o fato é cometido por funcionário público. (Incluído pela Lei 12.550, de 2011)",
+      "comentario": "Pune quem usa, vaza ou facilita o acesso a conteúdo sigiloso de concursos públicos, vestibulares, Enem ou outros exames previstos em lei para beneficiar alguém ou comprometer a credibilidade da prova. A pena sobe se houver dano à Administração Pública ou se o autor for funcionário público.",
+      "pegadinha": "A Vunesp costuma trocar a fração do § 3º ('1/3' por 'sexta parte', que é dos arts. 295 a 299) e dizer que o § 3º exige que o funcionário público tenha se prevalecido do cargo — aqui basta ser cometido por funcionário público. Também costuma limitar o inciso III apenas a universidades públicas (vale para qualquer ingresso no ensino superior)."
+    },
+    {
+      "id": "CP-312",
+      "numero": "Art. 312",
+      "assunto": "Peculato",
+      "texto": "Art. 312 - Apropriar-se o funcionário público de dinheiro, valor ou qualquer outro bem móvel, público ou particular, de que tem a posse em razão do cargo, ou desviá-lo, em proveito próprio ou alheio:\nPena - reclusão, de dois a doze anos, e multa.\n§ 1º - Aplica-se a mesma pena, se o funcionário público, embora não tendo a posse do dinheiro, valor ou bem, o subtrai, ou concorre para que seja subtraído, em proveito próprio ou alheio, valendo-se de facilidade que lhe proporciona a qualidade de funcionário.\nPeculato culposo\n§ 2º - Se o funcionário concorre culposamente para o crime de outrem:\nPena - detenção, de três meses a um ano.\n§ 3º - No caso do parágrafo anterior, a reparação do dano, se precede à sentença irrecorrível, extingue a punibilidade; se lhe é posterior, reduz de metade a pena imposta.",
+      "comentario": "Pune o servidor que toma para si ou desvia bem móvel (público ou particular) cuja posse tem pelo cargo (peculato-apropriação/desvio), ou que o furta usando a facilidade do cargo mesmo sem ter a posse (peculato-furto). Prevê ainda a forma culposa, em que reparar o dano antes do trânsito em julgado extingue a punibilidade.",
+      "pegadinha": "Campeão na Vunesp: o § 3º (extinção da punibilidade ou redução pela metade com reparação do dano) vale SOMENTE para o peculato CULPOSO (§ 2º), jamais para o doloso — e o marco é a 'sentença irrecorrível' (não o recebimento da denúncia). Atenção também: o bem pode ser PÚBLICO OU PARTICULAR, desde que seja MÓVEL."
+    },
+    {
+      "id": "CP-313",
+      "numero": "Art. 313",
+      "assunto": "Peculato mediante erro de outrem",
+      "texto": "Art. 313 - Apropriar-se de dinheiro ou qualquer utilidade que, no exercício do cargo, recebeu por erro de outrem:\nPena - reclusão, de um a quatro anos, e multa.",
+      "comentario": "Conhecido como 'peculato-estelionato', ocorre quando o funcionário público recebe dinheiro ou utilidade por engano de outra pessoa durante o exercício do cargo e decide ficar com o bem em vez de devolvê-lo.",
+      "pegadinha": "A Vunesp costuma dizer que o próprio funcionário induziu a vítima ao erro (se ele enganou a vítima, não é Art. 313 — aqui o erro é espontâneo de outrem) ou trocar a pena pela do Art. 312 (no 313 é reclusão de 1 a 4 anos, e multa, bem menor que 2 a 12 anos)."
+    },
+    {
+      "id": "CP-313-A",
+      "numero": "Art. 313-A",
+      "assunto": "Inserção de dados falsos em sistema de informações",
+      "texto": "Art. 313-A. Inserir ou facilitar, o funcionário autorizado, a inserção de dados falsos, alterar ou excluir indevidamente dados corretos nos sistemas informatizados ou bancos de dados da Administração Pública com o fim de obter vantagem indevida para si ou para outrem ou para causar dano: (Incluído pela Lei nº 9.983, de 2000)\nPena - reclusão, de 2 (dois) a 12 (doze) anos, e multa. (Incluído pela Lei nº 9.983, de 2000)",
+      "comentario": "Chamado de 'peculato eletrônico', pune o funcionário autorizado que insere dados falsos, facilita essa inserção ou altera/exclui dados corretos em sistemas da Administração Pública, visando vantagem indevida ou causar dano.",
+      "pegadinha": "A Vunesp compara direto com o 313-B: no 313-A, o sujeito ativo é o funcionário AUTORIZADO (não qualquer servidor), o objeto são DADOS (e não o programa/sistema), exige finalidade especial (vantagem indevida ou dano) e a pena é altíssima (reclusão de 2 a 12 anos, e multa)."
+    },
+    {
+      "id": "CP-313-B",
+      "numero": "Art. 313-B",
+      "assunto": "Modificação ou alteração não autorizada de sistema de informações",
+      "texto": "Art. 313-B. Modificar ou alterar, o funcionário, sistema de informações ou programa de informática sem autorização ou solicitação de autoridade competente: (Incluído pela Lei nº 9.983, de 2000)\nPena - detenção, de 3 (três) meses a 2 (dois) anos, e multa. (Incluído pela Lei nº 9.983, de 2000)\nParágrafo único. As penas são aumentadas de um terço até a metade se da modificação ou alteração resulta dano para a Administração Pública ou para o administrado. (Incluído pela Lei nº 9.983, de 2000)",
+      "comentario": "Pune o funcionário que altera o próprio sistema de informações ou programa de informática da Administração sem autorização ou pedido da chefia competente. Se a alteração causar dano ao órgão público ou ao cidadão, a pena aumenta de 1/3 até metade.",
+      "pegadinha": "A Vunesp troca o parágrafo único tentando restringir o aumento apenas ao dano à Administração Pública (inclui também dano 'para o administrado') ou altera a fração ('um terço até a metade'). Também costuma confundir com o 313-A: aqui mexe-se no SISTEMA/PROGRAMA, sem exigir intuito de vantagem, e a pena é de detenção."
+    },
+    {
+      "id": "CP-314",
+      "numero": "Art. 314",
+      "assunto": "Extravio, sonegação ou inutilização de livro ou documento",
+      "texto": "Art. 314 - Extraviar livro oficial ou qualquer documento, de que tem a guarda em razão do cargo; sonegá-lo ou inutilizá-lo, total ou parcialmente:\nPena - reclusão, de um a quatro anos, se o fato não constitui crime mais grave.",
+      "comentario": "Pune o funcionário que faz sumir, esconde/recusa entregar (sonega) ou destrói/inutiliza, no todo ou em parte, livro oficial ou qualquer documento que estava sob sua guarda por causa do cargo. É crime subsidiário.",
+      "pegadinha": "A Vunesp costuma colocar pena de multa no Art. 314 (NÃO tem pena de multa, só reclusão de 1 a 4 anos), omitir a subsidiariedade ('se o fato não constitui crime mais grave') ou confundir com o Art. 305 (supressão de documento, que é crime comum) e o Art. 337 (subtração/inutilização por particular)."
+    },
+    {
+      "id": "CP-315",
+      "numero": "Art. 315",
+      "assunto": "Emprego irregular de verbas ou rendas públicas",
+      "texto": "Art. 315 - Dar às verbas ou rendas públicas aplicação diversa da estabelecida em lei:\nPena - detenção, de um a três meses, ou multa.",
+      "comentario": "Pune o servidor que usa dinheiro público em uma finalidade pública diferente daquela que a lei determinou — por exemplo, usar verba vinculada à saúde para pavimentar ruas, sem embolsar nada.",
+      "pegadinha": "A Vunesp adora trocar por peculato-desvio (Art. 312): no Art. 315 o destino continua sendo de interesse público (apenas diverso do previsto em lei), enquanto no peculato-desvio o destino é proveito próprio ou alheio. Atenção à pena branda: detenção de 1 a 3 meses, OU multa."
+    },
+    {
+      "id": "CP-316",
+      "numero": "Art. 316",
+      "assunto": "Concussão e excesso de exação",
+      "texto": "Art. 316 - Exigir, para si ou para outrem, direta ou indiretamente, ainda que fora da função ou antes de assumi-la, mas em razão dela, vantagem indevida:\nPena - reclusão, de 2 (dois) a 12 (doze) anos, e multa. (Redação dada pela Lei nº 13.964, de 2019)\nExcesso de exação\n§ 1º - Se o funcionário exige tributo ou contribuição social que sabe ou deveria saber indevido, ou, quando devido, emprega na cobrança meio vexatório ou gravoso, que a lei não autoriza: (Redação dada pela Lei nº 8.137, de 27.12.1990)\nPena - reclusão, de 3 (três) a 8 (oito) anos, e multa. (Redação dada pela Lei nº 8.137, de 27.12.1990)\n§ 2º - Se o funcionário desvia, em proveito próprio ou de outrem, o que recebeu indevidamente para recolher aos cofres públicos:\nPena - reclusão, de dois a doze anos, e multa.",
+      "comentario": "A concussão ocorre quando o servidor EXIGE vantagem indevida em razão da função (mesmo de férias ou antes da posse). Já o excesso de exação (§ 1º) pune a cobrança de tributo/contribuição social indevido ou por meio humilhante/ilegal, com pena agravada se o valor for desviado (§ 2º).",
+      "pegadinha": "Três alvos clássicos da Vunesp: (1) Concussão usa o verbo EXIGIR (enquanto corrupção passiva usa solicitar/receber/aceitar promessa); (2) a pena da concussão foi atualizada para 2 a 12 anos (igual à corrupção passiva — a banca tenta usar a pena antiga de 2 a 8); (3) no § 1º (excesso de exação), a pena mínima é MAIOR que a do caput (3 a 8 anos) e abrange 'sabe ou deveria saber indevido'."
+    },
+    {
+      "id": "CP-317",
+      "numero": "Art. 317",
+      "assunto": "Corrupção passiva",
+      "texto": "Art. 317 - Solicitar ou receber, para si ou para outrem, direta ou indiretamente, ainda que fora da função ou antes de assumi-la, mas em razão dela, vantagem indevida, ou aceitar promessa de tal vantagem:\nPena - reclusão, de 2 (dois) a 12 (doze) anos, e multa. (Redação dada pela Lei nº 10.763, de 12.11.2003)\n§ 1º - A pena é aumentada de um terço, se, em conseqüência da vantagem ou promessa, o funcionário retarda ou deixa de praticar qualquer ato de ofício ou o pratica infringindo dever funcional.\n§ 2º - Se o funcionário pratica, deixa de praticar ou retarda ato de ofício, com infração de dever funcional, cedendo a pedido ou influência de outrem:\nPena - detenção, de três meses a um ano, ou multa.",
+      "comentario": "Pune o funcionário que pede, recebe ou aceita promessa de vantagem indevida em razão da função (aumentando a pena em 1/3 se ele efetivamente atrasa, omite ou pratica ato ilegal por causa disso). O § 2º pune a corrupção passiva privilegiada, quando o servidor viola o dever apenas para atender pedido ou influência de alguém, sem receber vantagem.",
+      "pegadinha": "Pegadinha favorita da Vunesp: diferenciar o § 2º (corrupção passiva privilegiada — cede a PEDIDO OU INFLUÊNCIA de outrem, sem vantagem) da prevaricação (Art. 319 — age por INTERESSE OU SENTIMENTO PESSOAL, sem pedido de terceiro). Outra pegadinha: no § 2º a multa é alternativa ('ou multa'), enquanto na prevaricação é cumulativa ('e multa')."
+    },
+    {
+      "id": "CP-319",
+      "numero": "Art. 319",
+      "assunto": "Prevaricação",
+      "texto": "Art. 319 - Retardar ou deixar de praticar, indevidamente, ato de ofício, ou praticá-lo contra disposição expressa de lei, para satisfazer interesse ou sentimento pessoal: (Vide ADPF 881)\nPena - detenção, de três meses a um ano, e multa.",
+      "comentario": "Ocorre quando o servidor atrasa ou deixa de fazer algo que era sua obrigação, ou faz algo contra a lei, movido por interesse próprio ou sentimento pessoal (como raiva, amizade, preguiça ou vingança).",
+      "pegadinha": "A Vunesp sempre tenta confundir prevaricação (sentimento/interesse pessoal, pena de detenção de 3 meses a 1 ano E multa) com corrupção passiva privilegiada (Art. 317, § 2º — ceder a pedido ou influência de outrem, pena com OU multa) e condescendência criminosa (Art. 320 — por indulgência, deixar de punir subordinado)."
+    },
+    {
+      "id": "CP-319-A",
+      "numero": "Art. 319-A",
+      "assunto": "Prevaricação imprópria (acesso a celular por preso)",
+      "texto": "Art. 319-A. Deixar o Diretor de Penitenciária e/ou agente público, de cumprir seu dever de vedar ao preso o acesso a aparelho telefônico, de rádio ou similar, que permita a comunicação com outros presos ou com o ambiente externo: (Incluído pela Lei nº 11.466, de 2007)\nPena: detenção, de 3 (três) meses a 1 (um) ano.",
+      "comentario": "Pune o diretor de presídio ou agente público que omite seu dever de impedir que presos tenham acesso a celular, rádio ou aparelho similar de comunicação, seja para falar com outros detentos ou com o mundo exterior.",
+      "pegadinha": "Três detalhes que a Vunesp explora: (1) NÃO exige interesse ou sentimento pessoal (diferente do Art. 319); (2) NÃO tem pena de multa (apenas detenção de 3 meses a 1 ano); (3) abrange comunicação tanto com o ambiente externo quanto 'com outros presos'."
+    },
+    {
+      "id": "CP-320",
+      "numero": "Art. 320",
+      "assunto": "Condescendência criminosa",
+      "texto": "Art. 320 - Deixar o funcionário, por indulgência, de responsabilizar subordinado que cometeu infração no exercício do cargo ou, quando lhe falte competência, não levar o fato ao conhecimento da autoridade competente:\nPena - detenção, de quinze dias a um mês, ou multa.",
+      "comentario": "Pune o superior hierárquico que, por pena, tolerância ou clemência (indulgência), deixa de responsabilizar um subordinado que cometeu infração funcional — ou não comunica o fato a quem tem poder para puni-lo.",
+      "pegadinha": "A Vunesp costuma testar o motivo específico: exige INDULGÊNCIA (clemência/pena). Se o chefe deixou de punir por vingança, amizade íntima/interesse pessoal ou medo de represália, vai para prevaricação (Art. 319); se cedeu a pedido de terceiro, vai para o Art. 317, § 2º. Também exige que o infrator seja SUBORDINADO."
+    },
+    {
+      "id": "CP-321",
+      "numero": "Art. 321",
+      "assunto": "Advocacia administrativa",
+      "texto": "Art. 321 - Patrocinar, direta ou indiretamente, interesse privado perante a administração pública, valendo-se da qualidade de funcionário:\nPena - detenção, de um a três meses, ou multa.\nParágrafo único - Se o interesse é ilegítimo:\nPena - detenção, de três meses a um ano, além da multa.",
+      "comentario": "Pune o funcionário público que atua como 'despachante' ou defensor de um interesse particular dentro da Administração Pública, usando a influência ou facilidade do seu cargo. Mesmo se o interesse for legítimo há crime; se for ilegítimo, a pena aumenta e a multa passa a ser obrigatória.",
+      "pegadinha": "Pegadinha clássica da Vunesp: afirmar que só existe crime se o interesse privado patrocinado for ilegítimo (ERRADO — se for legítimo configura o caput; se for ilegítimo, incide a qualificadora do parágrafo único). Observe também que o autor NÃO precisa ser advogado (qualquer funcionário público pode praticar) e que no parágrafo único a multa é cumulativa ('além da multa')."
+    },
+    {
+      "id": "CP-322",
+      "numero": "Art. 322",
+      "assunto": "Violência arbitrária",
+      "texto": "Art. 322 - Praticar violência, no exercício de função ou a pretexto de exercê-la:\nPena - detenção, de seis meses a três anos, além da pena correspondente à violência.",
+      "comentario": "Pune o funcionário público que pratica violência física durante o exercício de suas funções ou usando o cargo como pretexto. A pena deste crime soma-se obrigatoriamente à pena da violência praticada (como lesão corporal).",
+      "pegadinha": "A Vunesp costuma omitir a expressão 'ou a pretexto de exercê-la' (restringindo apenas ao efetivo exercício da função), inserir pena de multa (o Art. 322 NÃO prevê multa) ou afirmar que a pena da violência é absorvida (ao contrário: aplica-se 'além da pena correspondente à violência')."
+    },
+    {
+      "id": "CP-323",
+      "numero": "Art. 323",
+      "assunto": "Abandono de função",
+      "texto": "Art. 323 - Abandonar cargo público, fora dos casos permitidos em lei:\nPena - detenção, de quinze dias a um mês, ou multa.\n§ 1º - Se do fato resulta prejuízo público:\nPena - detenção, de três meses a um ano, e multa.\n§ 2º - Se o fato ocorre em lugar compreendido na faixa de fronteira:\nPena - detenção, de um a três anos, e multa.",
+      "comentario": "Pune o servidor que abandona seu cargo público sem autorização legal. A pena aumenta se o abandono gerar prejuízo público (§ 1º) e fica ainda maior se ocorrer na faixa de fronteira (§ 2º).",
+      "pegadinha": "A Vunesp adora trocar a pena do § 2º (faixa de fronteira) para 'reclusão' (é DETENÇÃO em todas as formas do Art. 323) e confundir a multa: no caput é alternativa ('ou multa'), enquanto nos §§ 1º e 2º é cumulativa ('e multa')."
+    },
+    {
+      "id": "CP-324",
+      "numero": "Art. 324",
+      "assunto": "Exercício funcional ilegalmente antecipado ou prolongado",
+      "texto": "Art. 324 - Entrar no exercício de função pública antes de satisfeitas as exigências legais, ou continuar a exercê-la, sem autorização, depois de saber oficialmente que foi exonerado, removido, substituído ou suspenso:\nPena - detenção, de quinze dias a um mês, ou multa.",
+      "comentario": "Pune o servidor que começa a trabalhar antes de cumprir os requisitos legais (como posse ou exames) ou que continua exercendo o cargo, sem autorização, após ser oficialmente comunicado de exoneração, remoção, substituição ou suspensão.",
+      "pegadinha": "A Vunesp costuma retirar o advérbio 'oficialmente' (se soube apenas por boato, não há crime) ou confundir este crime com usurpação de função pública (Art. 328): no Art. 324 o agente tem/teve vínculo com a função, enquanto no Art. 328 é um particular estranho ao cargo."
+    },
+    {
+      "id": "CP-325",
+      "numero": "Art. 325",
+      "assunto": "Violação de sigilo funcional",
+      "texto": "Art. 325 - Revelar fato de que tem ciência em razão do cargo e que deva permanecer em segredo, ou facilitar-lhe a revelação:\nPena - detenção, de seis meses a dois anos, ou multa, se o fato não constitui crime mais grave.\n§ 1º Nas mesmas penas deste artigo incorre quem: (Incluído pela Lei nº 9.983, de 2000)\nI - permite ou facilita, mediante atribuição, fornecimento e empréstimo de senha ou qualquer outra forma, o acesso de pessoas não autorizadas a sistemas de informações ou banco de dados da Administração Pública; (Incluído pela Lei nº 9.983, de 2000)\nII - se utiliza, indevidamente, do acesso restrito. (Incluído pela Lei nº 9.983, de 2000)\n§ 2º Se da ação ou omissão resulta dano à Administração Pública ou a outrem: (Incluído pela Lei nº 9.983, de 2000)\nPena - reclusão, de 2 (dois) a 6 (seis) anos, e multa. (Incluído pela Lei nº 9.983, de 2000)",
+      "comentario": "Pune o servidor que revela ou facilita a revelação de segredo conhecido em razão do cargo, bem como quem empresta senha ou usa indevidamente acesso restrito a sistemas públicos. Se causar dano à Administração ou a terceiros, a pena salta para reclusão de 2 a 6 anos e multa.",
+      "pegadinha": "A Vunesp cobra bastante o § 1º (empréstimo de senha de sistema público cai no Art. 325, não no 313-A/313-B) e o § 2º: o dano que qualifica o crime pode ser 'à Administração Pública OU A OUTREM' (a banca tenta excluir terceiros) e muda a pena de detenção para RECLUSÃO."
+    },
+    {
+      "id": "CP-326",
+      "numero": "Art. 326",
+      "assunto": "Violação do sigilo de proposta de concorrência",
+      "texto": "Art. 326 - Devassar o sigilo de proposta de concorrência pública, ou proporcionar a terceiro o ensejo de devassá-lo:\nPena - Detenção, de três meses a um ano, e multa.",
+      "comentario": "Pune o funcionário público que quebra o sigilo de uma proposta em concorrência pública (licitação) ou cria oportunidade para que outra pessoa descubra o conteúdo sigiloso antes da hora.",
+      "pegadinha": "A Vunesp costuma testar a literalidade: pune tanto quem devassa diretamente quanto quem 'proporciona a terceiro o ensejo de devassá-lo', e a pena tem multa cumulativa ('e multa'), diferentemente do Art. 325 caput ('ou multa')."
+    },
+    {
+      "id": "CP-327",
+      "numero": "Art. 327",
+      "assunto": "Conceito de funcionário público para efeitos penais",
+      "texto": "Art. 327 - Considera-se funcionário público, para os efeitos penais, quem, embora transitoriamente ou sem remuneração, exerce cargo, emprego ou função pública.\n§ 1º - Equipara-se a funcionário público quem exerce cargo, emprego ou função em entidade paraestatal, e quem trabalha para empresa prestadora de serviço contratada ou conveniada para a execução de atividade típica da Administração Pública. (Incluído pela Lei nº 9.983, de 2000)\n§ 2º - A pena será aumentada da terça parte quando os autores dos crimes previstos neste Capítulo forem ocupantes de cargos em comissão ou de função de direção ou assessoramento de órgão da administração direta, sociedade de economia mista, empresa pública ou fundação instituída pelo poder público. (Incluído pela Lei nº 6.799, de 1980)",
+      "comentario": "Define o conceito amplo de funcionário público no Direito Penal, incluindo quem atua de forma temporária ou sem remuneração (como jurados e mesários) e empregados de terceirizadas que executam atividade típica da Administração. Também aumenta a pena em 1/3 para ocupantes de cargos em comissão, direção ou assessoramento nos órgãos listados.",
+      "pegadinha": "Artigo queridinho da Vunesp: (1) no caput, vale mesmo sem remuneração ou transitoriamente; (2) no § 1º, a empresa contratada/conveniada precisa executar atividade TÍPICA da Administração (a banca troca por 'qualquer atividade'); (3) no § 2º, a fração é TERÇA PARTE e a letra da lei lista administração direta, SEM, EP e fundação — NÃO inclui expressamente 'autarquia'."
+    },
+    {
+      "id": "CP-328",
+      "numero": "Art. 328",
+      "assunto": "Usurpação de função pública",
+      "texto": "Art. 328 - Usurpar o exercício de função pública:\nPena - detenção, de três meses a dois anos, e multa.\nParágrafo único - Se do fato o agente aufere vantagem:\nPena - reclusão, de dois a cinco anos, e multa.",
+      "comentario": "Inicia os crimes praticados por particular contra a Administração: pune quem assume e pratica atos de uma função pública sem ter legitimidade para isso. Se obtiver alguma vantagem com a fraude, a pena passa a ser de reclusão de 2 a 5 anos e multa.",
+      "pegadinha": "A Vunesp costuma dizer que o crime exige que o agente obtenha lucro/vantagem para se consumar (ERRADO: auferir vantagem é a qualificadora do parágrafo único, que muda a pena de detenção para reclusão). Também confunde com o Art. 324 (que é praticado por funcionário público)."
+    },
+    {
+      "id": "CP-329",
+      "numero": "Art. 329",
+      "assunto": "Resistência",
+      "texto": "Art. 329 - Opor-se à execução de ato legal, mediante violência ou ameaça a funcionário competente para executá-lo ou a quem lhe esteja prestando auxílio:\nPena - detenção, de dois meses a dois anos.\n§ 1º - Se o ato, em razão da resistência, não se executa:\nPena - reclusão, de um a três anos.\n§ 2º - As penas deste artigo são aplicáveis sem prejuízo das correspondentes à violência.",
+      "comentario": "Pune o particular que tenta impedir a execução de um ato legal usando violência ou ameaça contra o servidor competente ou contra quem o ajuda. Se conseguir impedir a execução do ato, a pena passa a ser reclusão de 1 a 3 anos, sempre somada às penas da violência.",
+      "pegadinha": "Quatro pegadinhas frequentes da Vunesp: (1) exige VIOLÊNCIA OU AMEAÇA (resistência passiva, como apenas se jogar no chão, não configura Art. 329); (2) abrange quem esteja 'prestando auxílio' ao funcionário; (3) o Art. 329 NÃO prevê pena de multa (nem no caput nem no § 1º); (4) se o ato não se executa (§ 1º), a pena vira RECLUSÃO."
+    },
+    {
+      "id": "CP-330",
+      "numero": "Art. 330",
+      "assunto": "Desobediência",
+      "texto": "Art. 330 - Desobedecer a ordem legal de funcionário público:\nPena - detenção, de quinze dias a seis meses, e multa.",
+      "comentario": "Pune o particular que descumpre uma ordem legal e direta dada por funcionário público competente (sem usar violência ou ameaça).",
+      "pegadinha": "A Vunesp adora trocar a pena da desobediência comparando com desacato e resistência: na desobediência (Art. 330) a pena é detenção de 15 dias a 6 meses E multa (cumulativa); no desacato (Art. 331) é OU multa; na resistência (Art. 329) NÃO há multa. Além disso, a ordem deve ser LEGAL."
+    },
+    {
+      "id": "CP-331",
+      "numero": "Art. 331",
+      "assunto": "Desacato",
+      "texto": "Art. 331 - Desacatar funcionário público no exercício da função ou em razão dela:\nPena - detenção, de seis meses a dois anos, ou multa.",
+      "comentario": "Pune o particular que ofende, humilha ou menospreza um funcionário público enquanto ele está trabalhando ou por causa do seu cargo.",
+      "pegadinha": "A Vunesp costuma omitir a expressão 'ou em razão dela' (tentando limitar o crime apenas ao expediente/local de trabalho) ou colocar multa cumulativa ('e multa'), quando o texto prevê detenção de 6 meses a 2 anos OU multa."
+    },
+    {
+      "id": "CP-332",
+      "numero": "Art. 332",
+      "assunto": "Tráfico de influência",
+      "texto": "Art. 332 - Solicitar, exigir, cobrar ou obter, para si ou para outrem, vantagem ou promessa de vantagem, a pretexto de influir em ato praticado por funcionário público no exercício da função: (Redação dada pela Lei nº 9.127, de 1995)\nPena - reclusão, de 2 (dois) a 5 (cinco) anos, e multa. (Redação dada pela Lei nº 9.127, de 1995)\nParágrafo único - A pena é aumentada da metade, se o agente alega ou insinua que a vantagem é também destinada ao funcionário. (Redação dada pela Lei nº 9.127, de 1995)",
+      "comentario": "Pune o particular que 'vende fumaça', pedindo, exigindo ou recebendo vantagem (ou promessa) sob o pretexto de influenciar o ato de um funcionário público. Se alegar ou insinuar que parte do dinheiro também irá para o servidor, a pena aumenta pela metade.",
+      "pegadinha": "Campeão de pegadinhas da Vunesp: (1) o aumento do parágrafo único é da METADE (1/2), e não de 1/3; (2) é crime praticado por PARTICULAR e não exige que o funcionário público saiba ou participe; (3) se o 'prestígio' alegado for junto a juiz, jurado, MP, funcionário de justiça, perito, tradutor, intérprete ou testemunha, o crime não é Art. 332, mas Exploração de Prestígio (Art. 357)."
+    },
+    {
+      "id": "CP-333",
+      "numero": "Art. 333",
+      "assunto": "Corrupção ativa",
+      "texto": "Art. 333 - Oferecer ou prometer vantagem indevida a funcionário público, para determiná-lo a praticar, omitir ou retardar ato de ofício:\nPena - reclusão, de 2 (dois) a 12 (doze) anos, e multa. (Redação dada pela Lei nº 10.763, de 12.11.2003)\nParágrafo único - A pena é aumentada de um terço, se, em razão da vantagem ou promessa, o funcionário retarda ou omite ato de ofício, ou o pratica infringindo dever funcional.",
+      "comentario": "Pune o particular que oferece ou promete vantagem indevida a um funcionário público para que ele faça, deixe de fazer ou atrase um ato do seu cargo. A pena aumenta em 1/3 se o servidor efetivamente atrasar, omitir ou praticar o ato violando seu dever.",
+      "pegadinha": "Pegadinha clássica da Vunesp: o caput traz APENAS os verbos OFERECER ou PROMETER (não traz o verbo 'dar' — se o funcionário pediu propina primeiro e o particular apenas entregou, não configura corrupção ativa) e exige que o ato seja de ofício; já o parágrafo único (aumento de 1/3) só incide se o funcionário retarda, omite ou pratica INFRINGINDO dever funcional."
+    },
+    {
+      "id": "CP-336",
+      "numero": "Art. 336",
+      "assunto": "Inutilização de edital ou de sinal",
+      "texto": "Art. 336 - Rasgar ou, de qualquer forma, inutilizar ou conspurcar edital afixado por ordem de funcionário público; violar ou inutilizar selo ou sinal empregado, por determinação legal ou por ordem de funcionário público, para identificar ou cerrar qualquer objeto:\nPena - detenção, de um mês a um ano, ou multa.",
+      "comentario": "Pune quem rasga, suja (conspurca) ou inutiliza um edital oficial afixado por ordem de funcionário público, bem como quem rompe ou inutiliza lacres, selos ou sinais oficiais usados para identificar ou fechar objetos.",
+      "pegadinha": "A Vunesp costuma confundir o Art. 336 com o Art. 296 (falsificação de selo público): aqui não há falsificação, mas sim violação/inutilização de edital ou lacre (selo/sinal) que identifica ou fecha objeto. Atenção também à pena branda: detenção de 1 mês a 1 ano OU multa (não é reclusão)."
+    },
+    {
+      "id": "CP-337",
+      "numero": "Art. 337",
+      "assunto": "Subtração ou inutilização de livro ou documento",
+      "texto": "Art. 337 - Subtrair, ou inutilizar, total ou parcialmente, livro oficial, processo ou documento confiado à custódia de funcionário, em razão de ofício, ou de particular em serviço público:\nPena - reclusão, de dois a cinco anos, se o fato não constitui crime mais grave.",
+      "comentario": "Pune o particular (ou o funcionário que não tem a guarda) que furta ou inutiliza, total ou parcialmente, livro oficial, processo ou documento que estava sob a custódia de um servidor ou de um particular prestando serviço público. É crime subsidiário.",
+      "pegadinha": "Comparação clássica da Vunesp entre Art. 314 e Art. 337: o Art. 337 inclui EXPRESSAMENTE a palavra 'processo' (o 314 não traz) e abrange documento sob guarda de 'particular em serviço público'; além disso, a pena do 337 (reclusão de 2 a 5 anos, SEM multa) é maior que a do 314 (1 a 4 anos, também sem multa)."
+    },
+    {
+      "id": "CP-339",
+      "numero": "Art. 339",
+      "assunto": "Denunciação caluniosa",
+      "texto": "Art. 339. Dar causa à instauração de inquérito policial, de procedimento investigatório criminal, de processo judicial, de processo administrativo disciplinar, de inquérito civil ou de ação de improbidade administrativa contra alguém, imputando-lhe crime, infração ético-disciplinar ou ato ímprobo de que o sabe inocente: (Redação dada pela Lei nº 14.110, de 2020)\nPena - reclusão, de dois a oito anos, e multa.\n§ 1º - A pena é aumentada de sexta parte, se o agente se serve de anonimato ou de nome suposto.\n§ 2º - A pena é diminuída de metade, se a imputação é de prática de contravenção.",
+      "comentario": "Pune quem provoca uma investigação ou processo (policial, criminal, judicial, disciplinar, civil ou de improbidade) contra uma pessoa determinada, acusando-a de crime, infração ético-disciplinar ou ato ímprobo sabendo que ela é inocente. Aumenta 1/6 no anonimato/nome falso e reduz pela metade se a acusação for de contravenção.",
+      "pegadinha": "Campeão de provas da Vunesp: (1) exige que a acusação seja CONTRA ALGUÉM determinado (se não aponta culpado, é Art. 340); (2) a Lei 14.110/2020 incluiu procedimento investigatório criminal, PAD, infração ético-disciplinar e ato ímprobo (a banca testa a redação desatualizada); (3) anonimato aumenta de SEXTA PARTE (§ 1º) e imputação de contravenção diminui de METADE (§ 2º)."
+    },
+    {
+      "id": "CP-340",
+      "numero": "Art. 340",
+      "assunto": "Comunicação falsa de crime ou de contravenção",
+      "texto": "Art. 340 - Provocar a ação de autoridade, comunicando-lhe a ocorrência de crime ou de contravenção que sabe não se ter verificado:\nPena - detenção, de um a seis meses, ou multa.",
+      "comentario": "Pune o 'falso trote' à polícia ou a outra autoridade: ocorre quando alguém comunica um crime ou contravenção que sabe nunca ter acontecido, movimentando a máquina pública sem acusar nenhuma pessoa específica.",
+      "pegadinha": "A Vunesp explora o trio 339 / 340 / 341: no Art. 340 o agente comunica CRIME OU CONTRAVENÇÃO inexistente SEM apontar um autor específico (se acusar alguém determinado sabendo ser inocente, vira Art. 339; se acusar a si mesmo, vira Art. 341 — mas só para crime)."
+    },
+    {
+      "id": "CP-341",
+      "numero": "Art. 341",
+      "assunto": "Auto-acusação falsa",
+      "texto": "Art. 341 - Acusar-se, perante a autoridade, de crime inexistente ou praticado por outrem:\nPena - detenção, de três meses a dois anos, ou multa.",
+      "comentario": "Pune quem assume falsamente perante uma autoridade a autoria de um crime que nunca aconteceu ou que foi cometido por outra pessoa (por exemplo, para proteger um familiar).",
+      "pegadinha": "Pegadinha clássica da Vunesp: o Art. 341 fala APENAS em CRIME (não inclui contravenção penal!). Se a pessoa se autoacusar de uma contravenção penal, o fato é atípico — diferentemente dos Arts. 339 (§ 2º) e 340, que abrangem contravenção."
+    },
+    {
+      "id": "CP-342",
+      "numero": "Art. 342",
+      "assunto": "Falso testemunho ou falsa perícia",
+      "texto": "Art. 342. Fazer afirmação falsa, ou negar ou calar a verdade como testemunha, perito, contador, tradutor ou intérprete em processo judicial, ou administrativo, inquérito policial, ou em juízo arbitral: (Redação dada pela Lei nº 10.268, de 28.8.2001)\nPena - reclusão, de 2 (dois) a 4 (quatro) anos, e multa. (Redação dada pela Lei nº 12.850, de 2013)\n§ 1º As penas aumentam-se de um sexto a um terço, se o crime é praticado mediante suborno ou se cometido com o fim de obter prova destinada a produzir efeito em processo penal, ou em processo civil em que for parte entidade da administração pública direta ou indireta. (Redação dada pela Lei nº 10.268, de 28.8.2001)\n§ 2º O fato deixa de ser punível se, antes da sentença no processo em que ocorreu o ilícito, o agente se retrata ou declara a verdade. (Redação dada pela Lei nº 10.268, de 28.8.2001)",
+      "comentario": "Pune testemunha, perito, contador, tradutor ou intérprete que mente, nega ou omite a verdade em processo judicial, administrativo, inquérito policial ou arbitragem. A pena aumenta de 1/6 a 1/3 em casos graves, mas o agente fica isento de punição se se retratar ou falar a verdade antes da sentença daquele processo.",
+      "pegadinha": "Altíssima incidência na Vunesp: (1) o rol inclui CONTADOR e vale também em processo administrativo, inquérito policial e juízo arbitral; (2) a retratação (§ 2º) deve ocorrer 'antes da sentença NO PROCESSO EM QUE OCORREU O ILÍCITO' (a banca troca por 'antes da sentença no processo do falso testemunho' ou 'antes do trânsito em julgado'); (3) o aumento de 1/6 a 1/3 abrange processo civil com entidade da Administração DIRETA OU INDIRETA."
+    },
+    {
+      "id": "CP-343",
+      "numero": "Art. 343",
+      "assunto": "Corrupção ativa de testemunha, perito, contador, tradutor ou intérprete",
+      "texto": "Art. 343. Dar, oferecer ou prometer dinheiro ou qualquer outra vantagem a testemunha, perito, contador, tradutor ou intérprete, para fazer afirmação falsa, negar ou calar a verdade em depoimento, perícia, cálculos, tradução ou interpretação: (Redação dada pela Lei nº 10.268, de 28.8.2001)\nPena - reclusão, de três a quatro anos, e multa. (Redação dada pela Lei nº 10.268, de 28.8.2001)\nParágrafo único. As penas aumentam-se de um sexto a um terço, se o crime é cometido com o fim de obter prova destinada a produzir efeito em processo penal ou em processo civil em que for parte entidade da administração pública direta ou indireta. (Redação dada pela Lei nº 10.268, de 28.8.2001)",
+      "comentario": "Pune quem suborna (dá, oferece ou promete dinheiro ou qualquer vantagem) uma testemunha, perito, contador, tradutor ou intérprete para que minta ou cale a verdade em depoimento, perícia, cálculos, tradução ou interpretação.",
+      "pegadinha": "A Vunesp costuma testar três pegadinhas aqui: (1) diferente da corrupção ativa do Art. 333, o Art. 343 inclui o verbo DAR ('Dar, oferecer ou prometer'); (2) a pena mínima é de 3 anos (maior que a do Art. 342, que começa em 2 anos); (3) NÃO existe causa de extinção da punibilidade por retratação no Art. 343."
+    },
+    {
+      "id": "CP-344",
+      "numero": "Art. 344",
+      "assunto": "Coação no curso do processo",
+      "texto": "Art. 344 - Usar de violência ou grave ameaça, com o fim de favorecer interesse próprio ou alheio, contra autoridade, parte, ou qualquer outra pessoa que funciona ou é chamada a intervir em processo judicial, policial ou administrativo, ou em juízo arbitral:\nPena - reclusão, de um a quatro anos, e multa, além da pena correspondente à violência.\nParágrafo único. A pena aumenta-se de 1/3 (um terço) até a metade se o processo envolver crime contra a dignidade sexual. (Incluído pela Lei nº 14.245, de 2021)",
+      "comentario": "Pune quem usa violência ou grave ameaça contra juiz, promotor, parte, testemunha ou qualquer envolvido em processo judicial, policial, administrativo ou arbitral para favorecer interesse próprio ou de terceiro. A pena aumenta de 1/3 até metade se o caso envolver crime contra a dignidade sexual.",
+      "pegadinha": "A Vunesp costuma cobrar a atualização da Lei Mariana Ferrer (parágrafo único: aumento de 1/3 até a metade em processos de crime contra a dignidade sexual) e tentar excluir o inquérito policial (o texto inclui expressamente 'processo judicial, POLICIAL ou administrativo, ou em juízo arbitral'). A pena também se soma à da violência."
+    },
+    {
+      "id": "CP-345",
+      "numero": "Art. 345",
+      "assunto": "Exercício arbitrário das próprias razões",
+      "texto": "Art. 345 - Fazer justiça pelas próprias mãos, para satisfazer pretensão, embora legítima, salvo quando a lei o permite:\nPena - detenção, de quinze dias a um mês, ou multa, além da pena correspondente à violência.\nParágrafo único - Se não há emprego de violência, somente se procede mediante queixa.",
+      "comentario": "Pune quem faz justiça com as próprias mãos para cobrar ou satisfazer um direito (mesmo que tenha razão), fora das exceções permitidas em lei. Se não houver violência física, a ação penal depende de queixa da vítima.",
+      "pegadinha": "Duas pegadinhas preferidas da Vunesp: (1) a pretensão pode ser LEGÍTIMA ('embora legítima') — ter razão não exclui o crime; (2) no parágrafo único, a regra é que SEM emprego de violência a ação penal é PRIVADA ('somente se procede mediante queixa'), mas COM violência passa a ser pública incondicionada."
+    },
+    {
+      "id": "CP-346",
+      "numero": "Art. 346",
+      "assunto": "Subtração, supressão ou dano a coisa própria em poder de terceiro",
+      "texto": "Art. 346 - Tirar, suprimir, destruir ou danificar coisa própria, que se acha em poder de terceiro por determinação judicial ou convenção:\nPena - detenção, de seis meses a dois anos, e multa.",
+      "comentario": "Pune o dono de um bem que o retira, esconde, destrói ou danifica enquanto esse bem estava legitimamente em poder de outra pessoa por ordem judicial (como penhora ou depósito) ou por contrato (como penhor ou aluguel).",
+      "pegadinha": "A Vunesp costuma omitir 'ou convenção' (dizendo que só é crime se a posse do terceiro decorrer de ordem judicial — ERRADO, contrato/convenção também vale) ou tentar enquadrar a conduta como furto ou dano comum (não é, porque a coisa é PRÓPRIA do agente)."
+    },
+    {
+      "id": "CP-347",
+      "numero": "Art. 347",
+      "assunto": "Fraude processual",
+      "texto": "Art. 347 - Inovar artificiosamente, na pendência de processo civil ou administrativo, o estado de lugar, de coisa ou de pessoa, com o fim de induzir a erro o juiz ou o perito:\nPena - detenção, de três meses a dois anos, e multa.\nParágrafo único - Se a inovação se destina a produzir efeito em processo penal, ainda que não iniciado, as penas aplicam-se em dobro.",
+      "comentario": "Pune quem altera artificialmente o estado de um local, objeto ou pessoa durante um processo civil ou administrativo para enganar o juiz ou o perito. Se a fraude visar produzir efeito em processo penal — mesmo antes de ele começar —, a pena dobra.",
+      "pegadinha": "Campeão de pegadinhas da Vunesp: no caput (processo civil ou administrativo), o processo precisa estar EM ANDAMENTO ('na pendência'); já no parágrafo único (processo penal), a pena aplica-se EM DOBRO 'AINDA QUE NÃO INICIADO' (ou seja, vale já na fase de inquérito ou antes dele). Atenção também ao alvo do engano: 'o juiz ou o perito'."
+    },
+    {
+      "id": "CP-357",
+      "numero": "Art. 357",
+      "assunto": "Exploração de prestígio",
+      "texto": "Art. 357 - Solicitar ou receber dinheiro ou qualquer outra utilidade, a pretexto de influir em juiz, jurado, órgão do Ministério Público, funcionário de justiça, perito, tradutor, intérprete ou testemunha:\nPena - reclusão, de um a cinco anos, e multa.\nParágrafo único - As penas aumentam-se de um terço, se o agente alega ou insinua que o dinheiro ou utilidade também se destina a qualquer das pessoas referidas neste artigo.",
+      "comentario": "Pune quem pede ou recebe dinheiro ou qualquer utilidade vendendo a ideia de que pode influenciar agentes ligados à Justiça (juiz, jurado, MP, servidor da justiça, perito, tradutor, intérprete ou testemunha). Se alegar ou insinuar que o valor também vai para alguma dessas pessoas, a pena aumenta em 1/3.",
+      "pegadinha": "Comparação clássica da Vunesp com o Tráfico de Influência (Art. 332): (1) no Art. 357 os verbos são apenas SOLICITAR ou RECEBER (no 332 há exigir, cobrar e obter); (2) o aumento do parágrafo único aqui é de UM TERÇO (no 332 é da METADE); (3) atenção ao rol taxativo — NÃO inclui delegado de polícia, advogado nem contador (diferente do Art. 342, que inclui contador)."
+    },
+    {
+      "id": "CP-359",
+      "numero": "Art. 359",
+      "assunto": "Desobediência a decisão judicial sobre perda ou suspensão de direito",
+      "texto": "Art. 359 - Exercer função, atividade, direito, autoridade ou múnus, de que foi suspenso ou privado por decisão judicial:\nPena - detenção, de três meses a dois anos, ou multa.",
+      "comentario": "Pune quem continua exercendo função, atividade, direito, autoridade ou encargo legal (múnus, como tutela ou curatela) após ter sido suspenso ou privado disso por ordem de um juiz.",
+      "pegadinha": "A Vunesp costuma trocar 'decisão judicial' por decisão administrativa (suspensão por conselho profissional ou órgão administrativo não configura o Art. 359) e alterar a multa de alternativa ('ou multa') para cumulativa ('e multa', como ocorre na desobediência comum do Art. 330)."
+    }
+  ]
+}

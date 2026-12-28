@@ -25,17 +25,26 @@
 
   /**
    * Expressão regular Unicode para o "Modo Lacuna":
-   * 1. Prazos, números seguidos de unidades jurídicas/temporais (ex: "5 dias", "15 dias", "30 (trinta) dias", "2 (dois) anos")
-   * 2. Frações e percentuais numéricos (ex: "1/3", "2/3", "50%")
-   * 3. Números por extenso seguidos de unidades de tempo (ex: "cinco dias", "quinze dias", "quarenta e oito horas")
-   * 4. Termos-chave recorrentes em pegadinhas de banca (salvo, exceto, vedado, obrigatório, facultativo, sempre, nunca, juiz, escrivão e flexões)
+   * 1. Intervalos de penas e prazos (ex: "dois a oito anos", "1 (um) a 4 (quatro) anos", "seis meses a dois anos")
+   * 2. Prazos e quantidades isoladas (ex: "5 dias", "15 dias", "30 (trinta) dias", "2 (dois) anos")
+   * 3. Frações numéricas e por extenso (ex: "1/3 (um terço)", "sexta parte", "terça parte", "metade", "dobro")
+   * 4. Espécies de pena e cumulatividade de multa ("reclusão", "detenção", "e multa", "ou multa", "além da multa")
+   * 5. Termos-chave de pegadinhas de banca (salvo, exceto, vedado, obrigatório, sempre, nunca, juiz, escrivão, de ofício, culposo, etc.)
    */
+  const NUM_EXTENSO = '(?:um|uma|dois|duas|três|quatro|cinco|seis|sete|oito|nove|dez|onze|doze|quinze|vinte|trinta|quarenta(?:\\s+e\\s+oito)?|cinquenta|cinqüenta|sessenta|setenta(?:\\s+e\\s+duas)?|oitenta|noventa|cem|cento\\s+e\\s+oitenta)';
+  const NUM_TOKEN = `(?:\\d+(?:\\s*\\([^)\\n]{1,35}\\))?|${NUM_EXTENSO})`;
+  const UNIDADE_TEMPO = '(?:dias?\\s+úteis|dias?\\s+corridos|dias?|meses|mês|anos?|horas?|minutos?|salários?-mínimos?|vezes|por\\s+cento|%)';
+
   const LACUNA_REGEX = new RegExp(
     '(?<![\\p{L}\\p{N}])(' +
-      '\\d+(?:\\s*\\([^)\\n]{1,35}\\))?\\s*(?:dias?\\s+úteis|dias?\\s+corridos|dias?|meses|mês|anos?|horas?|minutos?|salários?-mínimos?|vezes|por\\s+cento|%)' +
-      '|\\d+\\/\\d+' +
-      '|(?:um|uma|dois|duas|três|quatro|cinco|seis|sete|oito|nove|dez|onze|doze|quinze|vinte|trinta|quarenta(?:\\s+e\\s+oito)?|cinquenta|cinqüenta|sessenta|setenta(?:\\s+e\\s+duas)?|oitenta|noventa|cem|cento\\s+e\\s+oitenta)\\s+(?:dias?|meses|mês|anos?|horas?)' +
-      '|de\\s+ofício|salvo|exceto|exceção|ressalvad[oa]s?|vedad[oa]s?|proibid[oa]s?|obrigatóri[oa]s?|obrigatoriamente|facultativ[oa]s?|facultad[oa]s?|sempre|nunca|jamais|somente|apenas|exclusivamente|independentemente|independerá|juiz(?:a|es)?|escriv(?:ão|ã|ães)' +
+      `${NUM_TOKEN}\\s+${UNIDADE_TEMPO}\\s+a\\s+${NUM_TOKEN}\\s+${UNIDADE_TEMPO}` +
+      `|${NUM_TOKEN}\\s+a\\s+${NUM_TOKEN}\\s+${UNIDADE_TEMPO}` +
+      `|${NUM_TOKEN}\\s+${UNIDADE_TEMPO}` +
+      '|\\d+\\/\\d+(?:\\s*\\([^)\\n]{1,25}\\))?' +
+      '|arts\\.\\s*\\d+\\s+a\\s+\\d+' +
+      '|um\\s+terço\\s+até\\s+a\\s+metade|sexta\\s+parte|terça\\s+parte|um\\s+terço|dois\\s+terços|três\\s+quartos|metade|dobro|triplo' +
+      '|reclusão|detenção|(?:e|ou|além\\s+da)\\s+multa' +
+      '|de\\s+ofício|sentença\\s+irrecorrível|sem\\s+remuneração|culposamente|culpos[oa]s?|salvo|exceto|exceção|ressalvad[oa]s?|vedad[oa]s?|proibid[oa]s?|vedar|obrigatóri[oa]s?|obrigatoriamente|facultativ[oa]s?|facultad[oa]s?|sempre|nunca|jamais|somente|apenas|exclusivamente|independentemente|independerá|juiz(?:a|es)?|escriv(?:ão|ã|ães)' +
     ')(?![\\p{L}\\p{N}])',
     'giu'
   );
