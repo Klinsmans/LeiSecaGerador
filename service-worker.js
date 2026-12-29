@@ -3,7 +3,7 @@
  * Faz pré-cache do App Shell e de todos os arquivos listados em dados/indice.json.
  */
 
-const CACHE_NAME = 'leiseca-pwa-v4';
+const CACHE_NAME = 'leiseca-pwa-v5';
 
 const APP_SHELL = [
   './',
