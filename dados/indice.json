@@ -2,6 +2,7 @@
   "arquivos": [
     "penal.json",
     "cpp.json",
+    "cpc.json",
     "leis_sp.json"
   ]
 }

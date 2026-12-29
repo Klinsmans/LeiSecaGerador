@@ -31,7 +31,7 @@
    * 4. Espécies de pena e cumulatividade de multa ("reclusão", "detenção", "e multa", "ou multa", "além da multa")
    * 5. Termos-chave de pegadinhas de banca (salvo, exceto, vedado, obrigatório, sempre, nunca, juiz, escrivão, de ofício, culposo, etc.)
    */
-  const NUM_EXTENSO = '(?:um|uma|dois|duas|três|quatro|cinco|seis|sete|oito|nove|dez|onze|doze|quinze|dezessete|dezoito|dezenove|vinte(?:\\s+e\\s+um|\\s+e\\s+cinco)?|trinta|quarenta(?:\\s+e\\s+oito)?|cinquenta|cinqüenta|sessenta|setenta(?:\\s+e\\s+duas)?|oitenta|noventa|cem|cento\\s+e\\s+oitenta)';
+  const NUM_EXTENSO = '(?:um|uma|dois|duas|três|quatro|cinco|seis|sete|oito|nove|dez|onze|doze|quinze|dezessete|dezoito|dezenove|vinte(?:\\s+e\\s+um|\\s+e\\s+cinco)?|trinta|quarenta(?:\\s+e\\s+oito)?|cinquenta|cinqüenta|sessenta|setenta(?:\\s+e\\s+duas)?|oitenta|noventa|cem|cento\\s+e\\s+oitenta|mil)';
   const NUM_TOKEN = `(?:\\d+(?:\\s*\\([^)\\n]{1,35}\\))?|${NUM_EXTENSO})`;
   const UNIDADE_TEMPO = '(?:dias?\\s+úteis|dias?\\s+corridos|dias?|meses|mês|anos?|horas?|minutos?|salários?-mínimos?|vezes|por\\s+cento|%|testemunhas?|jurados?|peritos?|recusas?)';
 
@@ -44,10 +44,14 @@
       '|\\d+\\/\\d+(?:\\s*\\([^)\\n]{1,25}\\))?' +
       '|(?:primeiro|segundo|terceiro|quarto|\\d+[º°])\\s+grau' +
       '|arts\\.\\s*\\d+\\s+a\\s+\\d+' +
-      '|um\\s+terço\\s+até\\s+a\\s+metade|sexta\\s+parte|terça\\s+parte|um\\s+terço|dois\\s+terços|três\\s+quartos|metade|dobro|triplo' +
+      '|um\\s+terço\\s+até\\s+a\\s+metade|sexta\\s+parte|terça\\s+parte|um\\s+terço|dois\\s+terços|três\\s+quartos|metade|em\\s+dobro|dobro|triplo' +
+      '|no\\s+mínimo|no\\s+máximo|pelo\\s+menos' +
       '|reclusão|detenção|(?:e|ou|além\\s+da)\\s+multa' +
-      '|carta\\s+rogatória|carta\\s+precatória|carta\\s+testemunhável|recurso\\s+em\\s+sentido\\s+estrito|apelação|absolvição\\s+sumária|impronúncia|pronúncia|por\\s+hora\\s+certa|hora\\s+certa|por\\s+edital|por\\s+mandado|por\\s+intermédio\\s+do\\s+chefe|pessoalmente|procedimento\\s+(?:ordinário|sumário|sumaríssimo)|Ministério\\s+Público' +
-      '|de\\s+ofício|sentença\\s+irrecorrível|sem\\s+remuneração|culposamente|culpos[oa]s?|salvo|exceto|exceção|ressalvad[oa]s?|vedad[oa]s?|proibid[oa]s?|vedar|não\\s+poder(?:á|ão)|nenhum(?:a)?|obrigatóri[oa]s?|obrigatoriamente|facultativ[oa]s?|facultad[oa]s?|sempre|nunca|jamais|somente|apenas|exclusivamente|independentemente|independerá|ju[ií]z(?:a|es)?|escriv(?:ão|ã|ães)' +
+      '|carta\\s+de\\s+ordem|carta\\s+arbitral|carta\\s+rogatória|carta\\s+precatória|carta\\s+testemunhável|agravo\\s+de\\s+instrumento|agravo\\s+interno|embargos\\s+de\\s+declaração|recurso\\s+em\\s+sentido\\s+estrito|recurso\\s+especial|recurso\\s+extraordinário|remessa\\s+necessária|apelação' +
+      '|tutela\\s+provisória|tutela\\s+de\\s+urgência|tutela\\s+d[ae]\\s+evidência|efeito\\s+suspensivo|trânsito\\s+em\\s+julgado|homologação\\s+judicial|julgamento\\s+colegiado' +
+      '|absolvição\\s+sumária|impronúncia|pronúncia|por\\s+hora\\s+certa|hora\\s+certa|por\\s+edital|por\\s+mandado|por\\s+intermédio\\s+do\\s+chefe|pessoalmente|procedimento\\s+(?:ordinário|sumário|sumaríssimo)' +
+      '|Ministério\\s+Público|Defensoria\\s+Pública|Advocacia\\s+Pública|Fazenda\\s+Pública|Conselho\\s+Nacional\\s+de\\s+Justiça|chefe\\s+de\\s+secretaria|oficia(?:l|is)\\s+de\\s+justiça' +
+      '|de\\s+ofício|sentença\\s+irrecorrível|sem\\s+remuneração|supletivamente|subsidiariamente|gratuitamente|culposamente|culpos[oa]s?|salvo|excetuando-se|excetuad[oa]s?|exceto|exceção|ressalvad[oa]s?|vedad[oa]s?|proibid[oa]s?|vedar|não\\s+poder(?:á|ão)|nenhum(?:a)?|obrigatóri[oa]s?|obrigatoriamente|facultativ[oa]s?|facultad[oa]s?|sempre|nunca|jamais|somente|apenas|exclusivamente|independentemente|independerá|ju[ií]z(?:a|es)?|escriv(?:ão|ã|ães)' +
     ')(?![\\p{L}\\p{N}])',
     'giu'
   );
