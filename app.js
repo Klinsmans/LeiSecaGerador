@@ -231,6 +231,32 @@
     salvarProgressoLocal();
   }
 
+  function migrarProgressoArtigosFatiados(todosArtigos) {
+    const idsAtuais = new Set(todosArtigos.map((a) => a.id));
+    let alterou = false;
+
+    for (const [idAntigo, st] of Object.entries({ ...state.progresso })) {
+      if (idsAtuais.has(idAntigo)) continue;
+      const prefixo = `${idAntigo}-`;
+      const fatias = todosArtigos.filter(
+        (a) => a.id.startsWith(prefixo) && /^\d+$/.test(a.id.slice(prefixo.length))
+      );
+      if (fatias.length > 0) {
+        fatias.forEach((f) => {
+          if (!state.progresso[f.id]) {
+            state.progresso[f.id] = st;
+          }
+        });
+        delete state.progresso[idAntigo];
+        alterou = true;
+      }
+    }
+
+    if (alterou) {
+      salvarProgressoLocal();
+    }
+  }
+
   /* ========================================================================
      Tema Claro / Escuro Nativo & Tamanho da Fonte
      ======================================================================== */
@@ -391,6 +417,7 @@
 
       state.materias = materiasCarregadas;
       state.todosArtigos = todosArtigos;
+      migrarProgressoArtigosFatiados(todosArtigos);
 
       renderizarHome();
 
@@ -702,7 +729,7 @@
       p.className = 'artigo-paragrafo';
 
       // Destaca visualmente parágrafos (§), incisos romanos ou alíneas subordinadas
-      if (idx > 0 && /^(§|Parágrafo único|[IVXLCDM]+\s*[-–—]|[a-z]\)|\d+\s*[-–—])/i.test(linha)) {
+      if (/^(§|Parágrafo único|[IVXLCDM]+\s*[-–—]|[a-z]\)|\d+\s*[-–—])/i.test(linha)) {
         p.classList.add('artigo-paragrafo--sub');
       }
 
